@@ -63,6 +63,7 @@
     ['Screenplay Editor', [
       ['À propos', '/fr/about'],
       ['Aide', '/fr/support'],
+      ['Gérer mon abonnement', 'https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00'],
       ['Confidentialité', '/fr/privacy'],
       ['Conditions d’utilisation', '/fr/terms']
     ]]
@@ -92,6 +93,7 @@
     ['Screenplay Editor', [
       ['About', '/about'],
       ['Support', '/support'],
+      ['Manage my subscription', 'https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00'],
       ['Privacy Policy', '/privacy'],
       ['Terms of Service', '/terms']
     ]]
