@@ -55,6 +55,7 @@
     ]],
     ['Pour qui', [
       ['Écoles et enseignants', '/fr/schools'],
+      ['Enseigner le scénario', '/fr/screenwriting-lesson-plans/'],
       ['Étudiants en cinéma', '/fr/landing-students'],
       ['Scénaristes en activité', '/fr/landing-professionals'],
       ['Ateliers d’écriture', '/fr/landing-writers-rooms'],

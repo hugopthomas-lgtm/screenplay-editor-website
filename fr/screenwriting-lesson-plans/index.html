@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enseigner l’écriture de scénario : cinq séances gratuites, dès 14 ans</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="Une progression gratuite pour enseigner l’écriture de scénario au lycée et en licence : cinq séances de 50 minutes, des exercices corrigés, une grille d’évaluation sur 20, et la mise en place dans Google Docs ou Word.">
+  <link rel="canonical" href="https://screenplayeditor.app/fr/screenwriting-lesson-plans/">
+  <link rel="alternate" hreflang="en" href="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <link rel="alternate" hreflang="fr" href="https://screenplayeditor.app/fr/screenwriting-lesson-plans/">
+  <link rel="alternate" hreflang="x-default" href="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Screenplay Editor">
+  <meta property="og:title" content="Enseigner l’écriture de scénario : cinq séances gratuites">
+  <meta property="og:description" content="Cinq séances de 50 minutes, des exercices corrigés et une grille, écrits par un cinéaste pour les enseignants. Libres de copie, d’impression et d’adaptation.">
+  <meta property="og:url" content="https://screenplayeditor.app/fr/screenwriting-lesson-plans/">
+  <meta property="og:image" content="https://screenplayeditor.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/header.js"></script>
+  <script src="/footer.js"></script>
+  <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/buttons.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <style>
+    .hero { padding-bottom: 20px; }
+    .hero h1 { text-wrap: balance; max-width: 20ch; }
+    .hero .lead { max-width: 60ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-note { font-size: var(--t-sm); color: var(--ink-3); margin-top: 14px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--ink-3); }
+    .facts strong { color: var(--ink); }
+    .section { padding-top: 66px; }
+    .section h2 { font-size: var(--t-2xl); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 0 0 12px; text-wrap: balance; }
+    .section h3 { font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 30px 0 8px; }
+    .section p { font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); max-width: 64ch; margin: 0 0 14px; }
+    .section p.tight { margin-bottom: 6px; }
+    .section ol, .section ul { max-width: 64ch; color: var(--ink-3); font-size: var(--t-base); line-height: var(--lh-body); margin: 0 0 14px; padding-left: 22px; }
+    .section li + li { margin-top: 8px; }
+    .section a { color: var(--violet-dark); text-decoration: underline; text-underline-offset: 3px; }
+    .section a.cta-button { color: #fff; text-decoration: none; }
+    .eyebrow { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); margin: 0 0 8px; }
+    .goal { font-size: var(--t-base); color: var(--ink); max-width: 64ch; margin: 0 0 16px; }
+    .k { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.92em; background: var(--paper-3, #f1f1f4); border-radius: 6px; padding: 1px 6px; }
+    .plan { list-style: none; padding: 0 !important; margin: 4px 0 18px; max-width: 64ch; }
+    .plan li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.08); margin: 0 !important; }
+    .plan li:first-child { border-top: 1px solid rgba(0,0,0,0.08); }
+    .plan .min { font-weight: var(--w-bold); color: var(--violet-dark); font-variant-numeric: tabular-nums; }
+    .tbl { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: var(--t-sm); }
+    .tbl th, .tbl td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
+    .tbl th { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); }
+    .tbl td:first-child { font-weight: var(--w-bold); color: var(--ink); }
+    .tbl td { color: var(--ink-3); }
+    .tblwrap { overflow-x: auto; }
+    .rubric td:first-child { min-width: 130px; }
+    .rubric td { min-width: 150px; }
+    .sheet { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 24px 26px; margin: 8px 0 18px; max-width: 64ch; }
+    .sheet p { color: var(--ink); margin: 0 0 10px; }
+    .sheet p:last-child { margin-bottom: 0; }
+    .sheet ol { color: var(--ink); margin: 0; }
+    .page { background: #fff; box-shadow: var(--shadow-1); border-radius: 4px; padding: 34px 40px; margin: 8px 0 18px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; line-height: 1; color: #111; max-width: 560px; }
+    .page div { margin: 0; }
+    .page .b { height: 14px; }
+    .page .ch { margin-left: 45%; }
+    .page .pa { margin-left: 35%; margin-right: 32%; }
+    .page .di { margin-left: 23%; margin-right: 22%; }
+    .page .tr { text-align: right; }
+    details.answer { max-width: 64ch; margin: 0 0 18px; }
+    details.answer summary { cursor: pointer; font-weight: var(--w-bold); color: var(--violet-dark); font-size: var(--t-base); }
+    details.answer[open] summary { margin-bottom: 10px; }
+    .card { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 28px 26px; display: flex; flex-direction: column; gap: 10px; }
+    .card h3 { margin: 0; font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); }
+    .card p { margin: 0; font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 18px 0 0; }
+    .cta-band { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 34px 32px; margin-top: 22px; }
+    .cta-band p { margin-bottom: 18px; }
+    .tail { padding-bottom: 90px; }
+    .toc { margin: 26px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 14px; max-width: 70ch; }
+    .toc li { margin: 0; }
+    .toc a { display: inline-block; font-size: var(--t-sm); color: var(--violet-dark); background: var(--paper-2); box-shadow: var(--shadow-1); border-radius: 999px; padding: 7px 14px; text-decoration: none; }
+    .toc a:hover { color: var(--paper-2); background: var(--violet-dark); }
+    .print-btn { font: inherit; cursor: pointer; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } .page { padding: 24px 20px; font-size: 12px; } .plan li { grid-template-columns: 52px minmax(0, 1fr); } }
+    @media print {
+      site-header, .ftr-shell, .toc, .hero-actions, .hero-note, .cta-band, .no-print { display: none !important; }
+      details.answer { display: block; }
+      details.answer > *:not(summary) { display: block; }
+      .section { padding-top: 28px; break-inside: auto; }
+      .lesson { break-before: page; }
+      .page, .sheet, .card { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+  <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+  <site-header></site-header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">Pour les enseignants</p>
+      <h1>Enseigner l’écriture de scénario en cinq séances, gratuitement</h1>
+      <p class="lead">C’est la progression que j’aimerais avoir sous la main si je devais enseigner le scénario à une classe de seconde lundi prochain. Cinq séances d’environ cinquante minutes mènent les élèves de «&nbsp;n’écrire que ce que la caméra voit&nbsp;» à une scène terminée, lue à voix haute devant la classe. Les exercices sont prêts à copier, les corrigés sont juste en dessous, et une grille d’évaluation sur 20 termine le tout. Copiez-la, imprimez-la, changez ce que vous voulez.</p>
+      <ul class="facts">
+        <li><strong>Âge&nbsp;:</strong> dès 14 ans, jusqu’à la licence</li>
+        <li><strong>Durée&nbsp;:</strong> 5 séances de 50 minutes</li>
+        <li><strong>Matériel&nbsp;:</strong> Google Docs ou Word, un vidéoprojecteur</li>
+        <li><strong>Prix&nbsp;:</strong> gratuit, sans inscription</li>
+      </ul>
+      <ul class="toc">
+        <li><a href="#seance-1">1. Ce que voit la caméra</a></li>
+        <li><a href="#seance-2">2. Les six formes de la page</a></li>
+        <li><a href="#seance-3">3. Les didascalies</a></li>
+        <li><a href="#seance-4">4. Dialogue et sous-texte</a></li>
+        <li><a href="#seance-5">5. Écrire, puis entendre</a></li>
+        <li><a href="#grille">Grille d’évaluation</a></li>
+        <li><a href="#classroom">Mise en place en classe</a></li>
+      </ul>
+      <div class="hero-actions">
+        <a class="cta-button" href="/fr/free-google-docs-screenplay-template">Prendre le modèle pour la classe</a>
+        <button class="cta-quiet print-btn" type="button" onclick="window.print()">Imprimer la progression</button>
+      </div>
+      <p class="hero-note">À l’impression, tous les corrigés s’ouvrent et chaque séance commence sur une nouvelle page.</p>
+    </section>
+
+    <section class="wrap section">
+      <h2>Comment la progression est construite</h2>
+      <p>La plupart des cours de scénario commencent par le format, et les élèves passent la première semaine à apprendre des marges pour une histoire qu’ils n’ont pas encore écrite. Ici, on fait l’inverse. La première séance n’a rien à voir avec un logiciel&nbsp;: les élèves y apprennent qu’un scénario ne décrit que ce qui peut être filmé, et tout le reste repose sur cette idée. Le format arrive en deuxième, une fois qu’ils savent à quoi il sert. Viennent ensuite les deux savoir-faire qui séparent un scénario d’une histoire racontée en dialogues&nbsp;: une action qu’un comédien peut jouer, et des répliques qui ne disent pas ce que le personnage pense.</p>
+      <p>À la fin, chaque élève a écrit une scène de deux à trois pages, l’a entendue lue par d’autres, et l’a réécrite. C’est cette dernière étape dont les élèves se souviennent.</p>
+    </section>
+
+    <section class="wrap section lesson" id="seance-1">
+      <p class="eyebrow">Séance 1</p>
+      <h2>N’écrire que ce que la caméra voit</h2>
+      <p class="goal"><strong>Objectif&nbsp;:</strong> comprendre qu’un scénario est le plan d’un film à tourner, et qu’une page dure environ une minute à l’écran.</p>
+      <p class="tight">Il vous faut les trois premières minutes d’un court métrage avec peu de dialogues. Choisissez-en un que la classe n’a jamais vu.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Montrez l’ouverture une fois avec le son. Puis une seconde fois, en demandant aux élèves de noter dans l’ordre tout ce qu’ils voient et entendent.</span></li>
+        <li><span class="min">20 min</span><span>Les élèves transforment leurs notes en phrases simples, au présent. Une seule règle&nbsp;: ne rien écrire qu’une caméra ou un micro ne pourrait enregistrer.</span></li>
+        <li><span class="min">15 min</span><span>Trois élèves lisent leur texte. La classe les arrête à chaque mot impossible à filmer&nbsp;: «&nbsp;elle se souvient&nbsp;», «&nbsp;il est nerveux&nbsp;», «&nbsp;des années plus tôt&nbsp;». Chacun est barré ou transformé en quelque chose de visible.</span></li>
+        <li><span class="min">5 min</span><span>Donnez-leur la règle d’usage&nbsp;: une page de scénario fait environ une minute de film. Leurs trois minutes devraient remplir à peu près trois pages. La plupart rempliront une demi-page, et c’est tout l’enjeu de la séance 3.</span></li>
+      </ul>
+      <p>Pour mettre un vrai scénario à côté du film, la <a href="/fr/resources/short-film-screenplay-template">page du modèle de court métrage</a> donne le scénario complet d’un court produit et primé à Clermont-Ferrand.</p>
+    </section>
+
+    <section class="wrap section lesson" id="seance-2">
+      <p class="eyebrow">Séance 2</p>
+      <h2>Les six formes de la page</h2>
+      <p class="goal"><strong>Objectif&nbsp;:</strong> reconnaître et utiliser les six éléments du format de scénario.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Projetez la page ci-dessous et nommez les six éléments&nbsp;: l’intitulé de scène, l’action, le nom du personnage, la didascalie de jeu entre parenthèses, la réplique, la transition. Faites remarquer que chacun reste toujours dans la même colonne.</span></li>
+        <li><span class="min">25 min</span><span>La page en vrac&nbsp;: les élèves transforment le paragraphe ci-dessous en scène mise en forme, dans leur copie du modèle.</span></li>
+        <li><span class="min">15 min</span><span>Ils échangent avec leur voisin, vérifient la page de l’autre avec la liste de contrôle, puis comparent avec le corrigé.</span></li>
+      </ul>
+      <div class="page" aria-label="Une page de scénario mise en forme">
+        <div>INT. BAR D’HÔTEL, TOKYO - NUIT</div>
+        <div class="b"></div>
+        <div>Des néons à travers la vitre. BOB, soixante ans,</div>
+        <div>cravate défaite, sirote un whisky qu’il n’a pas</div>
+        <div>commandé.</div>
+        <div class="b"></div>
+        <div class="ch">CHARLOTTE</div>
+        <div class="pa">(deux tabourets plus loin)</div>
+        <div class="di">Vous non plus, vous n’allez pas dormir.</div>
+        <div class="b"></div>
+        <div class="ch">BOB</div>
+        <div class="di">Je n’ai pas dormi depuis jeudi.</div>
+        <div class="b"></div>
+        <div class="tr">CUT&nbsp;:</div>
+      </div>
+      <h3>Exercice&nbsp;: la page en vrac</h3>
+      <div class="sheet">
+        <p>C’est la nuit, dans une laverie. Toutes les machines sont arrêtées sauf une, qui cogne. Nadia, dix-sept ans, est assise sur une chaise en plastique, un sac de cours sur les genoux. Un homme en manteau mouillé entre. Il s’appelle M. Okafor, c’est son professeur de chimie. Il la voit et s’arrête. Il dit&nbsp;: «&nbsp;Nadia&nbsp;? Il est onze heures du soir.&nbsp;» Sans lever les yeux, elle répond&nbsp;: «&nbsp;La machine est en panne, à la maison.&nbsp;» Il regarde la seule machine qui tourne, puis son sac, la seule chose qu’elle a avec elle. Il dit doucement&nbsp;: «&nbsp;Ça, ce n’est pas une lessive.&nbsp;» Elle dit&nbsp;: «&nbsp;Non.&nbsp;» Puis on passe dehors, où la pluie tombe sur sa voiture.</p>
+      </div>
+      <h3>La liste de contrôle</h3>
+      <ul>
+        <li>L’intitulé de scène commence par INT. ou EXT., donne un lieu et un moment, et il est en capitales.</li>
+        <li>Le nom d’un personnage est en capitales la première fois qu’il apparaît dans l’action, avec son âge.</li>
+        <li>Le nom au-dessus de chaque réplique est en capitales et s’écrit toujours de la même façon.</li>
+        <li>La réplique tient dans une colonne étroite, alignée à gauche, jamais centrée.</li>
+        <li>«&nbsp;Doucement&nbsp;» et «&nbsp;sans lever les yeux&nbsp;» sont devenus des didascalies de jeu, entre parenthèses, sous le nom.</li>
+        <li>Une seule ligne vide sépare deux éléments, jamais deux.</li>
+      </ul>
+      <details class="answer">
+        <summary>Afficher le corrigé</summary>
+        <div class="page" aria-label="La page en vrac, mise en forme">
+          <div>INT. LAVERIE - NUIT</div>
+          <div class="b"></div>
+          <div>Des rangées de machines à l’arrêt. Une seule</div>
+          <div>cogne.</div>
+          <div class="b"></div>
+          <div>NADIA (17 ans) est assise sur une chaise en</div>
+          <div>plastique, un sac de cours sur les genoux.</div>
+          <div class="b"></div>
+          <div>M. OKAFOR (la cinquantaine), son professeur de</div>
+          <div>chimie, entre, trempé. Il la voit. S’arrête.</div>
+          <div class="b"></div>
+          <div class="ch">M. OKAFOR</div>
+          <div class="di">Nadia&nbsp;? Il est onze heures du soir.</div>
+          <div class="b"></div>
+          <div class="ch">NADIA</div>
+          <div class="pa">(sans lever les yeux)</div>
+          <div class="di">La machine est en panne, à la maison.</div>
+          <div class="b"></div>
+          <div>Il regarde la machine qui cogne. Puis le sac, la</div>
+          <div>seule chose qu’elle a avec elle.</div>
+          <div class="b"></div>
+          <div class="ch">M. OKAFOR</div>
+          <div class="pa">(doucement)</div>
+          <div class="di">Ça, ce n’est pas une lessive.</div>
+          <div class="b"></div>
+          <div class="ch">NADIA</div>
+          <div class="di">Non.</div>
+          <div class="b"></div>
+          <div class="tr">CUT&nbsp;:</div>
+          <div class="b"></div>
+          <div>EXT. LAVERIE - NUIT</div>
+          <div class="b"></div>
+          <div>La pluie martèle le toit de sa voiture.</div>
+        </div>
+        <p>Deux points à discuter avec la classe. «&nbsp;Son professeur de chimie&nbsp;» ne se filme pas, et pourtant on le garde&nbsp;: la première apparition d’un personnage est le seul endroit où un scénario a le droit de raconter un peu. Et la scène fonctionne parce que personne n’explique pourquoi Nadia est là à onze heures du soir avec un sac de cours. Le spectateur le comprend seul, et c’est l’objet de la séance 4.</p>
+      </details>
+    </section>
+
+    <section class="wrap section lesson" id="seance-3">
+      <p class="eyebrow">Séance 3</p>
+      <h2>Les didascalies&nbsp;: montrer ce qu’on verrait</h2>
+      <p class="goal"><strong>Objectif&nbsp;:</strong> transformer des sentiments et des faits en choses qu’un comédien peut jouer et qu’une caméra peut filmer.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Lisez l’exemple corrigé à voix haute, puis les trois règles ci-dessous.</span></li>
+        <li><span class="min">25 min</span><span>Chaque élève réécrit les cinq phrases. Ceux qui finissent tôt en proposent deux versions.</span></li>
+        <li><span class="min">15 min</span><span>Recueillez au tableau les meilleures versions de chaque phrase. La classe vote pour celle qui en dit le plus avec le moins de mots.</span></li>
+      </ul>
+      <h3>Exercice&nbsp;: cinq phrases à réécrire</h3>
+      <div class="sheet">
+        <ol>
+          <li>Léo est en colère contre son frère.</li>
+          <li>Maya est nerveuse avant son entretien.</li>
+          <li>La maison est vide depuis des années.</li>
+          <li>Sam est amoureux de Jo depuis des mois et ne le lui a jamais dit.</li>
+          <li>Mamie commence à oublier des choses.</li>
+        </ol>
+      </div>
+      <p class="tight"><strong>Exemple corrigé, phrase 3&nbsp;:</strong></p>
+      <div class="page" aria-label="Exemple corrigé">
+        <div>De la poussière sur les touches du piano. Au mur</div>
+        <div>de la cuisine, un calendrier encore ouvert sur</div>
+        <div>mars 2019.</div>
+      </div>
+      <h3>Trois règles pour l’action</h3>
+      <ul>
+        <li><strong>Toujours au présent.</strong> Le film se déroule maintenant&nbsp;: «&nbsp;elle ouvre la porte&nbsp;», jamais «&nbsp;elle ouvrit&nbsp;» ni «&nbsp;elle va ouvrir&nbsp;».</li>
+        <li><strong>Quatre lignes au plus par paragraphe.</strong> L’œil du lecteur saute un bloc d’action trop long. Chaque nouveau paragraphe correspond à peu près à un nouveau plan.</li>
+        <li><strong>Les capitales seulement pour la première apparition d’un personnage.</strong> Ni pour insister, ni pour toute une ligne.</li>
+      </ul>
+      <details class="answer">
+        <summary>Afficher des réponses possibles</summary>
+        <div class="sheet">
+          <ol>
+            <li>Léo pose une assiette devant son frère. Assez fort pour la fêler.</li>
+            <li>Dans la salle d’attente, Maya relit pour la cinquième fois la même ligne de son CV.</li>
+            <li>De la poussière sur les touches du piano. Un calendrier encore ouvert sur mars 2019.</li>
+            <li>Jo rit devant son téléphone. Sam la regarde, et détourne les yeux dès qu’elle relève la tête.</li>
+            <li>Mamie sert le thé. Puis remplit une deuxième tasse, pour quelqu’un qui n’est pas là.</li>
+          </ol>
+        </div>
+        <p>Il n’y a pas de réponse unique. Une bonne version est une version qu’un comédien pourrait jouer sans vous demander ce que vous vouliez dire.</p>
+      </details>
+    </section>
+
+    <section class="wrap section lesson" id="seance-4">
+      <p class="eyebrow">Séance 4</p>
+      <h2>Dialogue et sous-texte</h2>
+      <p class="goal"><strong>Objectif&nbsp;:</strong> écrire des répliques où les personnages tournent autour de ce qu’ils pensent vraiment.</p>
+      <ul class="plan">
+        <li><span class="min">5 min</span><span>Expliquez le sous-texte en une phrase&nbsp;: les gens disent rarement la chose importante de front, et un bon dialogue fait comme eux.</span></li>
+        <li><span class="min">25 min</span><span>Par deux, les élèves écrivent la scène d’une page décrite ci-dessous.</span></li>
+        <li><span class="min">20 min</span><span>Deux binômes lisent leur scène à voix haute. La classe devine de quoi elle parle vraiment.</span></li>
+      </ul>
+      <h3>Exercice&nbsp;: ce qu’ils ne disent pas</h3>
+      <div class="sheet">
+        <p>Écrivez une scène d’une page entre deux personnes qui parlent d’une chose sans importance&nbsp;: à qui c’est le tour de faire la vaisselle, un chargeur de téléphone perdu, ce qu’on regarde ce soir.</p>
+        <p>En dessous, la scène parle d’autre chose, que ni l’un ni l’autre ne nomme. Choisissez&nbsp;: l’un des deux part vivre dans une autre ville, l’un des deux a trahi une promesse, l’un des deux connaît un secret sur l’autre.</p>
+        <p>Le vrai sujet ne doit jamais apparaître dans les répliques.</p>
+      </div>
+      <p>La lecture dit si c’est réussi. Si personne dans la classe ne devine le vrai sujet, il est trop enfoui. Si quelqu’un le trouve dès les trois premières répliques, un personnage s’en est trop approché. Les deux se corrigent facilement, et c’est en les corrigeant qu’on apprend.</p>
+      <p>Pour finir, demandez à chacun de barrer tous les «&nbsp;bonjour&nbsp;», «&nbsp;bon&nbsp;», «&nbsp;alors&nbsp;», et chaque fois qu’un personnage appelle l’autre par son prénom. La scène raccourcit, elle s’améliore, et ils le voient se produire.</p>
+    </section>
+
+    <section class="wrap section lesson" id="seance-5">
+      <p class="eyebrow">Séance 5</p>
+      <h2>Écrire une scène, puis l’entendre</h2>
+      <p class="goal"><strong>Objectif&nbsp;:</strong> écrire une scène complète et la réécrire après l’avoir entendue lue.</p>
+      <ul class="plan">
+        <li><span class="min">30 min</span><span>Chaque élève écrit une scène de deux à trois pages, seul, d’après la consigne ci-dessous.</span></li>
+        <li><span class="min">20 min</span><span>Lecture à la table, par groupes de trois ou quatre. Les autres élèves lisent les rôles&nbsp;; l’auteur se contente d’écouter et note chaque endroit où un lecteur bute, ou où le groupe rit quand il ne devrait pas.</span></li>
+      </ul>
+      <h3>La consigne</h3>
+      <div class="sheet">
+        <ol>
+          <li>Un seul lieu.</li>
+          <li>Deux ou trois personnages.</li>
+          <li>Un personnage veut quelque chose d’un autre et ne l’obtient pas, ou l’obtient à un prix.</li>
+          <li>Quelque chose a changé entre la première ligne et la dernière.</li>
+        </ol>
+      </div>
+      <p>À la maison, les élèves réécrivent d’après leurs notes, vérifient le format et rendent un PDF. Avant de le rendre, ils peuvent le passer dans notre <a href="/tools/format-checker">vérificateur de format gratuit</a> (en anglais), qui relève les remarques qu’écrirait un lecteur professionnel&nbsp;: taille de police, marges, intitulés de scène, tirades trop longues, un personnage écrit de deux façons. Votre temps de correction va à l’histoire, pas aux marges.</p>
+    </section>
+
+    <section class="wrap section lesson" id="grille">
+      <p class="eyebrow">Évaluation</p>
+      <h2>La grille d’évaluation</h2>
+      <p>Quatre critères notés chacun sur 5 pour la scène finale, soit une note sur 20. Les quatre niveaux reprennent l’échelle du livret scolaire.</p>
+      <div class="tblwrap">
+      <table class="tbl rubric">
+        <tr><th>Critère</th><th>Très satisfaisante (5)</th><th>Satisfaisante (4)</th><th>Fragile (2)</th><th>Insuffisante (1)</th></tr>
+        <tr><td>Format</td><td>Aucune erreur. Un lecteur ne remarquerait même pas le format.</td><td>Deux ou trois petites erreurs, comme une capitale oubliée ou une ligne vide de trop.</td><td>Les éléments se reconnaissent mais sont souvent mal placés.</td><td>La page se lit comme de la prose avec des noms devant les répliques.</td></tr>
+        <tr><td>Écriture visuelle</td><td>Chaque ligne d’action peut se filmer. Les sentiments passent par ce que font les personnages.</td><td>Surtout visuelle, avec une ou deux lignes qui disent ce que quelqu’un ressent.</td><td>L’action explique souvent des pensées ou un passé.</td><td>L’action résume l’histoire au lieu de décrire ce qu’on voit.</td></tr>
+        <tr><td>Dialogue</td><td>Les personnages ne parlent pas de la même façon et disent rarement ce qu’ils pensent.</td><td>Naturel, avec quelques répliques qui énoncent l’évidence.</td><td>Les personnages s’expliquent l’intrigue entre eux.</td><td>Les répliques portent toute la scène et rien ne se passe autour.</td></tr>
+        <tr><td>Construction de la scène</td><td>Quelqu’un veut quelque chose, rencontre une résistance, et la scène finit changée.</td><td>Un désir clair et un changement, avec quelques lignes en trop.</td><td>Il se passe quelque chose, mais sans enjeu.</td><td>Ni désir ni changement. La scène pourrait commencer ou finir n’importe où.</td></tr>
+      </table>
+      </div>
+      <p>Une note de 3 reste possible pour un travail entre «&nbsp;fragile&nbsp;» et «&nbsp;satisfaisant&nbsp;».</p>
+    </section>
+
+    <section class="wrap section" id="classroom">
+      <h2>La mise en place en classe</h2>
+      <p>La progression fonctionne avec n’importe quel traitement de texte. Voici l’organisation qui fait gagner le plus de temps dans un établissement équipé de Google.</p>
+      <ol>
+        <li>Ouvrez le <a href="/fr/free-google-docs-screenplay-template">modèle de scénario gratuit</a> et faites Fichier, puis Créer une copie, pour le mettre dans votre Drive.</li>
+        <li>Dans Google Classroom, créez un devoir, joignez votre copie et choisissez «&nbsp;Créer une copie pour chaque élève&nbsp;». Chaque élève reçoit une page déjà mise en forme, à son nom, et vous voyez son travail pendant qu’il écrit.</li>
+        <li>Des séances 2 à 5, les élèves peuvent mettre en forme à la main à partir du modèle, ou installer notre extension, qui place chaque ligne dans la bonne colonne pendant la frappe&nbsp;: Entrée après un intitulé de scène passe à l’action, Tab passe au nom d’un personnage.</li>
+        <li>Pour rendre leur travail, les élèves font Fichier, puis Télécharger, puis Document PDF.</li>
+      </ol>
+      <p>Si vos élèves sont mineurs et utilisent des comptes Google de l’établissement, l’administrateur de votre Google Workspace doit autoriser l’extension une fois avant qu’ils puissent s’y connecter. Cela prend quelques minutes, et nous envoyons à l’administrateur la marche à suivre exacte. Un établissement sous Microsoft peut suivre la même progression dans Word avec notre <a href="/fr/word/">complément pour Word</a>.</p>
+      <div class="cta-band">
+        <p>L’extension est gratuite pour les enseignants, quelle que soit la formule, aussi longtemps que vous enseignez. Les élèves peuvent écrire gratuitement avec des limites quotidiennes, ce qui suffit pour cette progression. Pour retirer toutes les limites à une classe, nous facturons par élève, jamais de licence d’établissement.</p>
+        <div class="hero-actions">
+          <a class="cta-button" href="/fr/schools">Voir l’offre pour votre établissement</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>Qui a écrit cette progression</h2>
+      <p>Je suis Hugo Thomas, cinéaste. J’ai réalisé deux longs métrages, Willy 1er et Juniors, tous les deux sur Netflix, et mes courts métrages ont été primés à Clermont-Ferrand. Je fabrique aussi Screenplay Editor, l’outil qui apporte le format de scénario dans Google Docs et Word, et que des élèves de plus de cent établissements utilisent déjà. Cette progression, c’est ce que j’enseignerais si j’avais cinq heures avec une classe. Si vous la menez et que vous changez quelque chose qui marche mieux, j’aimerais le savoir.</p>
+    </section>
+
+    <section class="wrap section tail">
+      <h2>Questions</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Pour quel âge&nbsp;?</h3>
+          <p>Dès 14 ans. Elle fonctionne telle quelle au lycée, en option ou en spécialité cinéma-audiovisuel comme en français, et en première année de licence. Avec des élèves plus jeunes, gardez les séances 1 à 3 et faites de la séance 4 un exercice collectif.</p>
+        </div>
+        <div class="card">
+          <h3>Faut-il un logiciel de scénario&nbsp;?</h3>
+          <p>Non. Chaque séance se fait dans Google Docs ou Word avec le modèle gratuit. Un logiciel fait gagner du temps à partir de la séance 2, parce que les élèves arrêtent de se battre avec les marges et pensent à la scène.</p>
+        </div>
+        <div class="card">
+          <h3>Suit-elle un programme officiel&nbsp;?</h3>
+          <p>Non. Elle a été pensée comme une première approche de l’écriture de scénario, ce qui recoupe le travail d’écriture demandé en cinéma-audiovisuel, mais elle ne suit pas un programme de l’Éducation nationale point par point.</p>
+        </div>
+        <div class="card">
+          <h3>Puis-je copier et adapter les exercices&nbsp;?</h3>
+          <p>Oui. Imprimez-les, mettez-les dans vos diaporamas ou vos fiches. Un lien vers cette page est apprécié, pas obligatoire.</p>
+        </div>
+        <div class="card">
+          <h3>Quel court métrage montrer en séance 1&nbsp;?</h3>
+          <p>N’importe quel court avec une ouverture forte et peu de dialogues. Les ouvertures muettes marchent le mieux, parce que les élèves doivent tout décrire au lieu de recopier des répliques.</p>
+        </div>
+        <div class="card">
+          <h3>Comment corriger le format vite&nbsp;?</h3>
+          <p>Demandez un PDF et passez-le dans le <a href="/tools/format-checker">vérificateur de format</a>. Il relève les erreurs en quelques secondes, la ligne «&nbsp;format&nbsp;» de la grille ne vous prend plus de temps et vos commentaires vont à l’histoire.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- PIED DE PAGE : écrit par build-footer.js depuis footer.js. Ne pas modifier à la main. -->
+  <footer class="ftr-shell">
+    <div class="ftr-wrap">
+      <div class="ftr-inner">
+        <div class="ftr-brand">
+          <a class="ftr-logo" href="/fr/">scrrrr<span class="ftr-dot">.</span></a>
+          <p class="ftr-tag">Le format professionnel du scénario, dans les Google&nbsp;Docs que vous avez déjà.</p>
+          <a class="ftr-lang" href="/">English</a>
+        </div>
+        <div class="ftr-cols">
+        <div class="ftr-col">
+          <h3>Le produit</h3>
+          <ul>
+            <li><a href="https://chromewebstore.google.com/detail/scrrrr-screenplay-editor/cgnainjnmiaimmeephomhkhpcjahmfln" target="_blank" rel="noopener">Extension Chrome</a></li>
+            <li><a href="https://workspace.google.com/marketplace/app/screenplay_editor_script_formatter_for_d/611158558476" target="_blank" rel="noopener">Module Google Docs</a></li>
+            <li><a href="/fr/pricing">Prix</a></li>
+            <li><a href="/fr/compare/">Comparer les outils</a></li>
+            <li><a href="/fr/free-google-docs-screenplay-template">Modèle gratuit</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Apprendre</h3>
+          <ul>
+            <li><a href="/fr/resources/how-to-write-screenplay-google-docs">Écrire un scénario dans Google Docs</a></li>
+            <li><a href="/fr/resources/screenplay-format-google-docs">Le format du scénario</a></li>
+            <li><a href="/fr/resources/">Modèles par genre</a></li>
+            <li><a href="/fr/resources/chromebook">Écrire sur Chromebook</a></li>
+            <li><a href="/tools/">Outils gratuits</a></li>
+            <li><a href="/fr/blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Pour qui</h3>
+          <ul>
+            <li><a href="/fr/schools">Écoles et enseignants</a></li>
+            <li><a href="/fr/screenwriting-lesson-plans/">Enseigner le scénario</a></li>
+            <li><a href="/fr/landing-students">Étudiants en cinéma</a></li>
+            <li><a href="/fr/landing-professionals">Scénaristes en activité</a></li>
+            <li><a href="/fr/landing-writers-rooms">Ateliers d’écriture</a></li>
+            <li><a href="/fr/landing-theater">Théâtre</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Screenplay Editor</h3>
+          <ul>
+            <li><a href="/fr/about">À propos</a></li>
+            <li><a href="/fr/support">Aide</a></li>
+            <li><a href="https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00" target="_blank" rel="noopener">Gérer mon abonnement</a></li>
+            <li><a href="/fr/privacy">Confidentialité</a></li>
+            <li><a href="/fr/terms">Conditions d’utilisation</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="ftr-base">
+        <p>&copy; 2026 Screenplay Editor. Fait par un scénariste, pour les scénaristes.</p>
+        <a href="mailto:hugopthomas@gmail.com">hugopthomas@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+<!-- FIN DU PIED DE PAGE -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Enseigner l’écriture de scénario en cinq séances",
+    "description": "Cinq séances de 50 minutes pour enseigner l’écriture de scénario dès 14 ans, avec exercices, corrigés et grille d’évaluation sur 20.",
+    "educationalLevel": "Lycée, licence",
+    "learningResourceType": "Séquence pédagogique",
+    "timeRequired": "PT250M",
+    "inLanguage": "fr",
+    "isAccessibleForFree": true,
+    "author": { "@type": "Person", "name": "Hugo P. Thomas" },
+    "publisher": { "@type": "Organization", "name": "Screenplay Editor", "url": "https://screenplayeditor.app" },
+    "url": "https://screenplayeditor.app/fr/screenwriting-lesson-plans/",
+    "datePublished": "2026-10-10",
+    "dateModified": "2026-10-10"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Pour quel âge est cette progression d’écriture de scénario ?", "acceptedAnswer": { "@type": "Answer", "text": "Dès 14 ans. Elle fonctionne telle quelle au lycée, en cinéma-audiovisuel comme en français, et en première année de licence." } },
+      { "@type": "Question", "name": "Faut-il un logiciel de scénario ?", "acceptedAnswer": { "@type": "Answer", "text": "Non. Chaque séance se fait dans Google Docs ou Word avec un modèle de scénario gratuit." } },
+      { "@type": "Question", "name": "Puis-je copier et adapter les exercices ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Vous pouvez les imprimer et les adapter pour votre classe. Un lien vers la page est apprécié, pas obligatoire." } },
+      { "@type": "Question", "name": "Combien de temps dure la progression ?", "acceptedAnswer": { "@type": "Answer", "text": "Cinq séances d’environ cinquante minutes, plus un travail à la maison pour réécrire la scène finale." } }
+    ]
+  }
+  </script>
+</body>
+</html>

@@ -55,6 +55,7 @@
     '/pricing': '/fr/pricing',
     '/about': '/fr/about',
     '/schools': '/fr/schools',
+    '/screenwriting-lesson-plans/': '/fr/screenwriting-lesson-plans/',
     '/support': '/fr/support',
     '/privacy': '/fr/privacy',
     '/terms': '/fr/terms',
