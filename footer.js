@@ -85,6 +85,7 @@
     ]],
     ['Who it is for', [
       ['Schools and teachers', '/schools'],
+      ['Screenwriting lesson plans', '/screenwriting-lesson-plans/'],
       ['Film students', '/landing-students'],
       ['Working screenwriters', '/landing-professionals'],
       ['Writers rooms', '/landing-writers-rooms'],

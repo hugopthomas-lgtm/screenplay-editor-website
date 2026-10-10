@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screenwriting Lesson Plans: A Free Five-Lesson Unit for Ages 14+</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="A free screenwriting unit for high school and first-year film classes: five 50-minute lessons, ready-to-copy exercises with answers, an assessment rubric, and how to run it in Google Docs or Word.">
+  <link rel="canonical" href="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <link rel="alternate" hreflang="en" href="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <link rel="alternate" hreflang="x-default" href="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Screenplay Editor">
+  <meta property="og:title" content="Screenwriting Lesson Plans: A Free Five-Lesson Unit">
+  <meta property="og:description" content="Five 50-minute lessons, exercises with answers and a rubric, written by a filmmaker for teachers. Free to copy, print and adapt.">
+  <meta property="og:url" content="https://screenplayeditor.app/screenwriting-lesson-plans/">
+  <meta property="og:image" content="https://screenplayeditor.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/header.js"></script>
+  <script src="/footer.js"></script>
+  <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/buttons.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <style>
+    .hero { padding-bottom: 20px; }
+    .hero h1 { text-wrap: balance; max-width: 20ch; }
+    .hero .lead { max-width: 60ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-note { font-size: var(--t-sm); color: var(--ink-3); margin-top: 14px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--ink-3); }
+    .facts strong { color: var(--ink); }
+    .section { padding-top: 66px; }
+    .section h2 { font-size: var(--t-2xl); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 0 0 12px; text-wrap: balance; }
+    .section h3 { font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 30px 0 8px; }
+    .section p { font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); max-width: 64ch; margin: 0 0 14px; }
+    .section p.tight { margin-bottom: 6px; }
+    .section ol, .section ul { max-width: 64ch; color: var(--ink-3); font-size: var(--t-base); line-height: var(--lh-body); margin: 0 0 14px; padding-left: 22px; }
+    .section li + li { margin-top: 8px; }
+    .section a { color: var(--violet-dark); text-decoration: underline; text-underline-offset: 3px; }
+    .eyebrow { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); margin: 0 0 8px; }
+    .goal { font-size: var(--t-base); color: var(--ink); max-width: 64ch; margin: 0 0 16px; }
+    .k { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.92em; background: var(--paper-3, #f1f1f4); border-radius: 6px; padding: 1px 6px; }
+    .plan { list-style: none; padding: 0 !important; margin: 4px 0 18px; max-width: 64ch; }
+    .plan li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.08); margin: 0 !important; }
+    .plan li:first-child { border-top: 1px solid rgba(0,0,0,0.08); }
+    .plan .min { font-weight: var(--w-bold); color: var(--violet-dark); font-variant-numeric: tabular-nums; }
+    .tbl { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: var(--t-sm); }
+    .tbl th, .tbl td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
+    .tbl th { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); }
+    .tbl td:first-child { font-weight: var(--w-bold); color: var(--ink); }
+    .tbl td { color: var(--ink-3); }
+    .tblwrap { overflow-x: auto; }
+    .rubric td:first-child { min-width: 130px; }
+    .rubric td { min-width: 150px; }
+    .sheet { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 24px 26px; margin: 8px 0 18px; max-width: 64ch; }
+    .sheet p { color: var(--ink); margin: 0 0 10px; }
+    .sheet p:last-child { margin-bottom: 0; }
+    .sheet ol { color: var(--ink); margin: 0; }
+    .page { background: #fff; box-shadow: var(--shadow-1); border-radius: 4px; padding: 34px 40px; margin: 8px 0 18px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; line-height: 1; color: #111; max-width: 560px; }
+    .page div { margin: 0; }
+    .page .b { height: 14px; }
+    .page .ch { margin-left: 45%; }
+    .page .pa { margin-left: 35%; margin-right: 32%; }
+    .page .di { margin-left: 23%; margin-right: 22%; }
+    .page .tr { text-align: right; }
+    details.answer { max-width: 64ch; margin: 0 0 18px; }
+    details.answer summary { cursor: pointer; font-weight: var(--w-bold); color: var(--violet-dark); font-size: var(--t-base); }
+    details.answer[open] summary { margin-bottom: 10px; }
+    .card { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 28px 26px; display: flex; flex-direction: column; gap: 10px; }
+    .card h3 { margin: 0; font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); }
+    .card p { margin: 0; font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 18px 0 0; }
+    .cta-band { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 34px 32px; margin-top: 22px; }
+    .cta-band p { margin-bottom: 18px; }
+    .tail { padding-bottom: 90px; }
+    .toc { margin: 26px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 14px; max-width: 70ch; }
+    .toc li { margin: 0; }
+    .toc a { display: inline-block; font-size: var(--t-sm); color: var(--violet-dark); background: var(--paper-2); box-shadow: var(--shadow-1); border-radius: 999px; padding: 7px 14px; text-decoration: none; }
+    .toc a:hover { color: var(--paper-2); background: var(--violet-dark); }
+    .print-btn { font: inherit; cursor: pointer; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } .page { padding: 24px 20px; font-size: 12px; } .plan li { grid-template-columns: 52px minmax(0, 1fr); } }
+    @media print {
+      site-header, .ftr-shell, .toc, .hero-actions, .hero-note, .cta-band, .no-print { display: none !important; }
+      details.answer { display: block; }
+      details.answer > *:not(summary) { display: block; }
+      .section { padding-top: 28px; break-inside: auto; }
+      .lesson { break-before: page; }
+      .page, .sheet, .card { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+  <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+  <site-header></site-header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">For teachers</p>
+      <h1>Screenwriting lesson plans: a five&#8209;lesson unit, free.</h1>
+      <p class="lead">This is the unit I would want if I had to teach screenwriting to a class of fifteen-year-olds next Monday. Five lessons of about fifty minutes take students from "write what the camera sees" to a finished scene that the class hears read aloud. The exercises are ready to copy, the answers are underneath, and there is a rubric at the end. Copy it, print it, change anything you like.</p>
+      <ul class="facts">
+        <li><strong>Ages:</strong> 14 and up, first-year university too</li>
+        <li><strong>Length:</strong> 5 lessons of 50 minutes</li>
+        <li><strong>Needs:</strong> Google Docs or Word, a projector</li>
+        <li><strong>Price:</strong> free, no sign-up</li>
+      </ul>
+      <ul class="toc">
+        <li><a href="#lesson-1">1. What the camera sees</a></li>
+        <li><a href="#lesson-2">2. The six shapes of a page</a></li>
+        <li><a href="#lesson-3">3. Action lines</a></li>
+        <li><a href="#lesson-4">4. Dialogue and subtext</a></li>
+        <li><a href="#lesson-5">5. Write it, hear it</a></li>
+        <li><a href="#rubric">Rubric</a></li>
+        <li><a href="#classroom">Run it in Google Classroom</a></li>
+      </ul>
+      <div class="hero-actions">
+        <a class="cta-button" href="/free-google-docs-screenplay-template">Get the class template</a>
+        <button class="cta-quiet print-btn" type="button" onclick="window.print()">Print the unit</button>
+      </div>
+      <p class="hero-note">Printing opens every answer and puts each lesson on its own page.</p>
+    </section>
+
+    <section class="wrap section">
+      <h2>How the unit is built.</h2>
+      <p>Most screenwriting courses start with format, and students spend the first week learning margins for a story they have not written. This unit goes the other way. Lesson one has nothing to do with software: students learn that a screenplay describes only what can be filmed, which is the idea everything else rests on. Format comes second, once they know what it is for. Then the two skills that separate a script from a story told in dialogue: action that an actor can play, and dialogue that does not say what the character means.</p>
+      <p>By the end, every student has written a two to three page scene, heard other people read it, and revised it. That last step is the one students remember.</p>
+    </section>
+
+    <section class="wrap section lesson" id="lesson-1">
+      <p class="eyebrow">Lesson 1</p>
+      <h2>Write only what the camera sees.</h2>
+      <p class="goal"><strong>Goal:</strong> students understand that a screenplay is a plan for something filmed, and that one page lasts about one minute on screen.</p>
+      <p class="tight">You need the first three minutes of any short film with little dialogue. Pick one your class has never seen.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Show the opening once with sound. Then a second time, and ask students to note everything they see and hear, in order.</span></li>
+        <li><span class="min">20 min</span><span>Students turn their notes into plain sentences in the present tense. The only rule: write nothing that a camera or a microphone could not record.</span></li>
+        <li><span class="min">15 min</span><span>Three students read theirs aloud. The class stops them at every word that cannot be filmed: "she remembers", "he is nervous", "years ago". Each one gets crossed out or turned into something visible.</span></li>
+        <li><span class="min">5 min</span><span>Give them the rule of thumb: one page of screenplay is about one minute of film. Their three minutes should fill about three pages. Most will have half a page, which is the point of lesson three.</span></li>
+      </ul>
+      <p>If you want a real script to put next to the film, the <a href="/resources/short-film-screenplay-template">short film template page</a> has the full screenplay of a produced short that won awards at Clermont-Ferrand.</p>
+    </section>
+
+    <section class="wrap section lesson" id="lesson-2">
+      <p class="eyebrow">Lesson 2</p>
+      <h2>The six shapes of a page.</h2>
+      <p class="goal"><strong>Goal:</strong> students recognise and use the six elements of screenplay format.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Project the formatted page below and name the six elements: scene heading, action, character, parenthetical, dialogue, transition. Point out that each one always sits in the same column.</span></li>
+        <li><span class="min">25 min</span><span>The messy page: students turn the paragraph below into a formatted scene in their own copy of the template.</span></li>
+        <li><span class="min">15 min</span><span>They swap with a neighbour and check each other's page against the checklist, then compare with the answer.</span></li>
+      </ul>
+      <div class="page" aria-label="A formatted screenplay page">
+        <div>INT. HOTEL BAR, TOKYO - NIGHT</div>
+        <div class="b"></div>
+        <div>Neon through the window. BOB, sixty, tie undone,</div>
+        <div>nurses a whisky he did not order.</div>
+        <div class="b"></div>
+        <div class="ch">CHARLOTTE</div>
+        <div class="pa">(one stool over)</div>
+        <div class="di">You're not going to sleep either.</div>
+        <div class="b"></div>
+        <div class="ch">BOB</div>
+        <div class="di">I haven't slept since Thursday.</div>
+        <div class="b"></div>
+        <div class="tr">CUT TO:</div>
+      </div>
+      <h3>Exercise: the messy page</h3>
+      <div class="sheet">
+        <p>It's night, inside a laundromat. All the machines are still except one, which thumps. Nadia, who is seventeen, sits on a plastic chair with a school bag on her knees. A man in a wet coat comes in. His name is Mr. Okafor and he is her chemistry teacher. He sees her and stops. He says, "Nadia? It's eleven o'clock." Without looking up, she says, "The machine at home is broken." He looks at the one machine that is running, then at her bag, the only thing she has with her. He says quietly, "That's not a washing load." She says, "No." Then we cut to outside, where the rain is coming down on his car.</p>
+      </div>
+      <h3>The checklist</h3>
+      <ul>
+        <li>The scene heading starts with INT. or EXT., names a place and a time, and is in capitals.</li>
+        <li>A character's name is in capitals the first time they appear in the action, with their age.</li>
+        <li>The name above each speech is in capitals and spelled the same way every time.</li>
+        <li>Dialogue sits in a narrow column, left aligned, never centred.</li>
+        <li>"Quietly" and "not looking up" have become parentheticals, in brackets, under the name.</li>
+        <li>There is one blank line between elements, never two.</li>
+      </ul>
+      <details class="answer">
+        <summary>Show the answer</summary>
+        <div class="page" aria-label="The messy page, formatted">
+          <div>INT. LAUNDROMAT - NIGHT</div>
+          <div class="b"></div>
+          <div>Rows of still machines. One thumps.</div>
+          <div class="b"></div>
+          <div>NADIA (17) sits on a plastic chair, a school bag</div>
+          <div>on her knees.</div>
+          <div class="b"></div>
+          <div>MR. OKAFOR (50s), her chemistry teacher, comes in</div>
+          <div>out of the rain. Sees her. Stops.</div>
+          <div class="b"></div>
+          <div class="ch">MR. OKAFOR</div>
+          <div class="di">Nadia? It's eleven o'clock.</div>
+          <div class="b"></div>
+          <div class="ch">NADIA</div>
+          <div class="pa">(not looking up)</div>
+          <div class="di">The machine at home is broken.</div>
+          <div class="b"></div>
+          <div>He looks at the thumping machine. Then at the bag,</div>
+          <div>the only thing she has with her.</div>
+          <div class="b"></div>
+          <div class="ch">MR. OKAFOR</div>
+          <div class="pa">(quietly)</div>
+          <div class="di">That's not a washing load.</div>
+          <div class="b"></div>
+          <div class="ch">NADIA</div>
+          <div class="di">No.</div>
+          <div class="b"></div>
+          <div class="tr">CUT TO:</div>
+          <div class="b"></div>
+          <div>EXT. LAUNDROMAT - NIGHT</div>
+          <div class="b"></div>
+          <div>Rain hammers the roof of his car.</div>
+        </div>
+        <p>Two things to discuss with the class. "Her chemistry teacher" cannot be filmed, yet it stays: a character's first appearance is the one place where a script is allowed to tell a little. And the scene works because nobody explains why Nadia is there at eleven at night with a school bag. The audience works it out, which is lesson four.</p>
+      </details>
+    </section>
+
+    <section class="wrap section lesson" id="lesson-3">
+      <p class="eyebrow">Lesson 3</p>
+      <h2>Action lines: show what we would see.</h2>
+      <p class="goal"><strong>Goal:</strong> students turn feelings and facts into things an actor can play and a camera can film.</p>
+      <ul class="plan">
+        <li><span class="min">10 min</span><span>Read the worked example aloud and the three rules below.</span></li>
+        <li><span class="min">25 min</span><span>Students rewrite the five lines, alone. Two versions of each if they finish early.</span></li>
+        <li><span class="min">15 min</span><span>Collect the best versions of each line on the board. Vote on the one that says the most in the fewest words.</span></li>
+      </ul>
+      <h3>Exercise: five lines to rewrite</h3>
+      <div class="sheet">
+        <ol>
+          <li>Leo is angry with his brother.</li>
+          <li>Maya is nervous about the interview.</li>
+          <li>The house has been empty for years.</li>
+          <li>Sam has been in love with Jo for months and has never told her.</li>
+          <li>Grandma is starting to forget things.</li>
+        </ol>
+      </div>
+      <p class="tight"><strong>Worked example, line 3:</strong></p>
+      <div class="page" aria-label="Worked example">
+        <div>Dust on the piano keys. On the kitchen wall, a</div>
+        <div>calendar still open on March 2019.</div>
+      </div>
+      <h3>Three rules for action</h3>
+      <ul>
+        <li><strong>Present tense, always.</strong> The film is happening now: "she opens the door", never "she opened" or "she will open".</li>
+        <li><strong>Four lines at most per paragraph.</strong> A reader's eye skips a block of action. Each new paragraph is roughly a new shot.</li>
+        <li><strong>Capitals only for a character's first appearance.</strong> Not for emphasis, not for the whole line.</li>
+      </ul>
+      <details class="answer">
+        <summary>Show possible answers</summary>
+        <div class="sheet">
+          <ol>
+            <li>Leo sets a plate in front of his brother. Hard enough to crack it.</li>
+            <li>In the waiting room, Maya reads the same line of her CV for the fifth time.</li>
+            <li>Dust on the piano keys. A calendar still open on March 2019.</li>
+            <li>Jo laughs at something on her phone. Sam watches her, and looks away the moment she looks up.</li>
+            <li>Grandma pours the tea. Then pours a second cup for someone who isn't there.</li>
+          </ol>
+        </div>
+        <p>There is no single right answer. A good version is one an actor could play without asking you what you meant.</p>
+      </details>
+    </section>
+
+    <section class="wrap section lesson" id="lesson-4">
+      <p class="eyebrow">Lesson 4</p>
+      <h2>Dialogue and subtext.</h2>
+      <p class="goal"><strong>Goal:</strong> students write dialogue where the characters talk around what they really mean.</p>
+      <ul class="plan">
+        <li><span class="min">5 min</span><span>Explain subtext in one sentence: people rarely say the important thing directly, and good dialogue copies them.</span></li>
+        <li><span class="min">25 min</span><span>In pairs, students write the one-page scene below.</span></li>
+        <li><span class="min">20 min</span><span>Two pairs read their scene aloud. The class guesses what the scene is really about.</span></li>
+      </ul>
+      <h3>Exercise: the thing they don't say</h3>
+      <div class="sheet">
+        <p>Write a one-page scene between two people who talk about something small: whose turn it is to do the dishes, a lost phone charger, what to watch tonight.</p>
+        <p>Underneath, the scene is about something else, which neither of them names. Choose one: one of them is moving to another city, one of them broke a promise, one of them knows a secret about the other.</p>
+        <p>The real subject must never appear in the dialogue.</p>
+      </div>
+      <p>The reading tells you whether it worked. If nobody in the class guesses the real subject, it is buried too deep. If someone guesses it in the first three lines, a character has come too close to saying it. Both are easy to fix, and fixing them is the lesson.</p>
+      <p>To finish, ask everyone to cross out every "hello", "well", "so" and every time a character calls the other by name. The scene gets shorter and better, and they see it happen.</p>
+    </section>
+
+    <section class="wrap section lesson" id="lesson-5">
+      <p class="eyebrow">Lesson 5</p>
+      <h2>Write a scene, then hear it.</h2>
+      <p class="goal"><strong>Goal:</strong> students write a complete scene and revise it after hearing it read.</p>
+      <ul class="plan">
+        <li><span class="min">30 min</span><span>Students write a scene of two to three pages, alone, with the brief below.</span></li>
+        <li><span class="min">20 min</span><span>Table read in groups of three or four. Other students read the parts; the writer only listens, and marks every place where a reader stumbles or the group laughs when it should not.</span></li>
+      </ul>
+      <h3>The brief</h3>
+      <div class="sheet">
+        <ol>
+          <li>One location.</li>
+          <li>Two or three characters.</li>
+          <li>One character wants something from another and does not get it, or gets it at a price.</li>
+          <li>Something has changed between the first line and the last.</li>
+        </ol>
+      </div>
+      <p>For homework, students revise from their notes, check the format, and hand in a PDF. Before they hand it in, they can run the PDF through the <a href="/tools/format-checker">free format checker</a>, which lists the notes a professional reader would write: font size, margins, scene headings, overlong speeches, a character spelled two ways. You will spend your marking time on the story instead of the margins.</p>
+    </section>
+
+    <section class="wrap section lesson" id="rubric">
+      <p class="eyebrow">Assessment</p>
+      <h2>The rubric.</h2>
+      <p>Four criteria, four levels, for the final scene. Score each criterion out of four, which gives a mark out of sixteen.</p>
+      <div class="tblwrap">
+      <table class="tbl rubric">
+        <tr><th>Criterion</th><th>4. Professional</th><th>3. Secure</th><th>2. Developing</th><th>1. Beginning</th></tr>
+        <tr><td>Format</td><td>No errors. A reader would not notice the format at all.</td><td>Two or three small slips, such as a missing capital or a blank line too many.</td><td>Elements are recognisable but often in the wrong place.</td><td>The page reads like prose with names in front of the lines.</td></tr>
+        <tr><td>Visual writing</td><td>Every line of action can be filmed. Feelings come through what characters do.</td><td>Mostly visual, with one or two lines that tell us what someone feels.</td><td>Action often explains thoughts or backstory.</td><td>Action is a summary of the story, not a description of what we see.</td></tr>
+        <tr><td>Dialogue</td><td>Characters sound different from each other and rarely say exactly what they mean.</td><td>Natural, with a few lines that state the obvious.</td><td>Characters explain the plot to each other.</td><td>Dialogue carries the whole scene and nothing happens around it.</td></tr>
+        <tr><td>Scene construction</td><td>Someone wants something, meets resistance, and the scene ends changed.</td><td>A clear want and a change, with some lines that could be cut.</td><td>Something happens, but nothing is at stake.</td><td>No want, no change. The scene could start or end anywhere.</td></tr>
+      </table>
+      </div>
+    </section>
+
+    <section class="wrap section" id="classroom">
+      <h2>Run it in Google Classroom.</h2>
+      <p>The unit works in any word processor. Here is the setup that saves the most time in a school that uses Google.</p>
+      <ol>
+        <li>Open the <a href="/free-google-docs-screenplay-template">free screenplay template</a> and use File, then Make a copy, to put it in your own Drive.</li>
+        <li>In Google Classroom, create an assignment, attach your copy, and choose "Make a copy for each student". Every student gets a formatted page with their name on the file, and you see their work as they write.</li>
+        <li>For lessons two to five, students can format by hand from the template, or install our extension, which places every line in the right column as they type: Enter after a scene heading goes to action, Tab goes to a character name.</li>
+        <li>To hand in, students use File, then Download, then PDF.</li>
+      </ol>
+      <p>If your students are under 18 and use school Google accounts, your Workspace administrator has to allow the extension once before students can sign in to it. It takes a few minutes, and we send the administrator the exact steps. Schools on Microsoft can run the same unit in Word with our <a href="/word/">Word add-in</a>.</p>
+      <div class="cta-band">
+        <p>The extension is free for teachers, on every plan, for as long as you teach. Students can write for free with daily limits, which covers this unit. If you want every limit gone for a class, we charge per student, never a site licence.</p>
+        <div class="hero-actions">
+          <a class="cta-button" href="/schools">See it for your school</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>Who wrote this.</h2>
+      <p>I'm Hugo Thomas, a French filmmaker. I have directed two feature films, both on Netflix, and my short films won awards at Clermont-Ferrand. I also make Screenplay Editor, the tool that brings screenplay format into Google Docs and Word, which students in more than a hundred schools already use. This unit is what I would teach if I had five hours with a class. If you run it and change something that works better, I would like to hear about it.</p>
+    </section>
+
+    <section class="wrap section tail">
+      <h2>Questions.</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>What age is this unit for?</h3>
+          <p>Fourteen and up. It works as written for high school film, media and English classes, and for a first-year university introduction. With younger students, keep lessons one to three and turn lesson four into a whole-class exercise.</p>
+        </div>
+        <div class="card">
+          <h3>Do students need screenwriting software?</h3>
+          <p>No. Every lesson works in Google Docs or Word with the free template. Software saves time from lesson two onwards, because students stop fighting the margins and think about the scene.</p>
+        </div>
+        <div class="card">
+          <h3>Can I copy and adapt the exercises?</h3>
+          <p>Yes. Print them, translate them, put them in your own slides or your school's course pack. A link back to this page is appreciated, not required.</p>
+        </div>
+        <div class="card">
+          <h3>How long does the unit take?</h3>
+          <p>Five lessons of about fifty minutes, plus one homework to revise the final scene. It stretches well to two weeks if you add a second table read.</p>
+        </div>
+        <div class="card">
+          <h3>Which short film should I show in lesson one?</h3>
+          <p>Any short with a strong opening and little dialogue. Silent openings work best, because students have to describe everything instead of copying lines.</p>
+        </div>
+        <div class="card">
+          <h3>How do I grade the format quickly?</h3>
+          <p>Ask for a PDF and run it through the <a href="/tools/format-checker">format checker</a>. It flags the errors in a few seconds, so the rubric's format line takes no time and your comments go to the story.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- PIED DE PAGE : écrit par build-footer.js depuis footer.js. Ne pas modifier à la main. -->
+  <footer class="ftr-shell">
+    <div class="ftr-wrap">
+      <div class="ftr-inner">
+        <div class="ftr-brand">
+          <a class="ftr-logo" href="/">scrrrr<span class="ftr-dot">.</span></a>
+          <p class="ftr-tag">Industry-standard screenplay formatting, inside the Google&nbsp;Docs you already have.</p>
+          <a class="ftr-lang" href="/fr/">Français</a>
+        </div>
+        <div class="ftr-cols">
+        <div class="ftr-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="https://chromewebstore.google.com/detail/scrrrr-screenplay-editor/cgnainjnmiaimmeephomhkhpcjahmfln" target="_blank" rel="noopener">Chrome extension</a></li>
+            <li><a href="https://workspace.google.com/marketplace/app/screenplay_editor_script_formatter_for_d/611158558476" target="_blank" rel="noopener">Google Docs add-on</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/compare/">Compare the tools</a></li>
+            <li><a href="/free-google-docs-screenplay-template">Free template</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="/resources/how-to-write-screenplay-google-docs">Write a screenplay in Google Docs</a></li>
+            <li><a href="/resources/screenplay-format-google-docs">Screenplay format</a></li>
+            <li><a href="/resources/">Genre templates</a></li>
+            <li><a href="/resources/chromebook">Write on a Chromebook</a></li>
+            <li><a href="/tools/">Free tools</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Who it is for</h3>
+          <ul>
+            <li><a href="/schools">Schools and teachers</a></li>
+            <li><a href="/screenwriting-lesson-plans/">Screenwriting lesson plans</a></li>
+            <li><a href="/landing-students">Film students</a></li>
+            <li><a href="/landing-professionals">Working screenwriters</a></li>
+            <li><a href="/landing-writers-rooms">Writers rooms</a></li>
+            <li><a href="/landing-theater">Playwrights</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Screenplay Editor</h3>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/support">Support</a></li>
+            <li><a href="https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00" target="_blank" rel="noopener">Manage my subscription</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="ftr-base">
+        <p>&copy; 2026 Screenplay Editor. Made by a screenwriter, for screenwriters.</p>
+        <a href="mailto:hugopthomas@gmail.com">hugopthomas@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+<!-- FIN DU PIED DE PAGE -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Screenwriting lesson plans: a free five-lesson unit",
+    "description": "Five 50-minute screenwriting lessons for ages 14 and up, with exercises, answers and an assessment rubric.",
+    "educationalLevel": "High school, first-year university",
+    "learningResourceType": "Lesson plan",
+    "timeRequired": "PT250M",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "author": { "@type": "Person", "name": "Hugo P. Thomas" },
+    "publisher": { "@type": "Organization", "name": "Screenplay Editor", "url": "https://screenplayeditor.app" },
+    "url": "https://screenplayeditor.app/screenwriting-lesson-plans/",
+    "datePublished": "2026-10-10",
+    "dateModified": "2026-10-10"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What age is this screenwriting unit for?", "acceptedAnswer": { "@type": "Answer", "text": "Fourteen and up. It works as written for high school film, media and English classes, and for a first-year university introduction." } },
+      { "@type": "Question", "name": "Do students need screenwriting software?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every lesson works in Google Docs or Word with a free screenplay template. Software saves time from the second lesson onwards." } },
+      { "@type": "Question", "name": "Can I copy and adapt the exercises?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can print, translate and adapt them for your class. A link back is appreciated, not required." } },
+      { "@type": "Question", "name": "How long does the unit take?", "acceptedAnswer": { "@type": "Answer", "text": "Five lessons of about fifty minutes, plus one homework to revise the final scene." } }
+    ]
+  }
+  </script>
+</body>
+</html>
