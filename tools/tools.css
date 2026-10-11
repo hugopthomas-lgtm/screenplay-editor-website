@@ -267,3 +267,11 @@ table.data td:last-child, table.data th:last-child { padding-right: 12px; border
   font-family: var(--mono); font-size: var(--t-sm); color: var(--ink-3);
   margin: 18px 0 10px; max-width: 46ch;
 }
+
+/* ---- Le pont vers le produit, sous le résultat (bridge.js) ---- */
+.bridge { margin-top: 26px; background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 30px 32px; max-width: 760px; }
+.bridge h3 { margin: 0 0 10px; font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); color: var(--ink); }
+.bridge p { margin: 0 0 20px; font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); max-width: 64ch; }
+.bridge-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.bridge .cta-button { color: #fff; text-decoration: none; }
+.bridge .cta-quiet { text-decoration: none; }

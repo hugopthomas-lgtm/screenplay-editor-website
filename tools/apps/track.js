@@ -9,6 +9,8 @@
 // le nom de l'outil et le nom de l'événement. Le scénario, lui, ne quitte
 // toujours pas la machine.
 
+import './bridge.js';
+
 const ENDPOINT = 'https://screenplay-editor-api.hugopthomas.workers.dev/web/hit';
 
 const TOOL = (() => {
