@@ -172,6 +172,21 @@
     .sig { font-family: var(--hand); font-size: var(--t-xl); color: var(--ink-2); margin-top: 26px; }
     .sig small { display: block; font-family: var(--sans); font-size: var(--t-sm); color: var(--ink-4); margin-top: 14px; }
 
+    /* ---- La version classe (11/10/2026) ---- */
+    .klass .gets { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .klass .get a { color: var(--violet-dark); text-decoration: underline; text-underline-offset: 3px; }
+    .join.klass-form { max-width: 760px; margin-top: 38px; }
+    .join.klass-form form { display: grid; grid-template-columns: 1.4fr 1.4fr 0.8fr 0.9fr; gap: 10px; }
+    .join.klass-form label { display: flex; flex-direction: column; gap: 6px; font-size: var(--t-xs); font-weight: var(--w-bold); letter-spacing: var(--ls-caps); text-transform: uppercase; color: var(--ink-3); }
+    .join.klass-form input, .join.klass-form select {
+      font-family: var(--sans); font-size: var(--t-base); color: var(--ink); text-transform: none; letter-spacing: normal; font-weight: var(--w-regular, 400);
+      background: #fff; border: 0; border-radius: var(--r-lg); padding: 15px 16px; box-shadow: var(--shadow-1); min-width: 0;
+    }
+    .join.klass-form input[type=email] { flex: none; width: auto; height: auto; }
+    .join.klass-form input:focus, .join.klass-form select:focus { outline: 2px solid var(--violet); outline-offset: 2px; }
+    .join.klass-form .hp { position: absolute; left: -9999px; }
+    .join.klass-form button { grid-column: 1 / -1; justify-self: start; margin-top: 6px; }
+
     .band.tail { padding-top: 76px; padding-bottom: 88px; }
     .fineprint { font-size: var(--t-sm); color: var(--ink-4); line-height: var(--lh-body); max-width: 62ch; margin: 54px 0 0; }
 
@@ -187,12 +202,14 @@
       .sheet { font-size: 11px; padding: 22px 20px 26px 30px; }
       .sheet .b { height: 11px; }
       .rules, .cols { grid-template-columns: 1fr; }
-      .gets { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .gets, .klass .gets { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .join.klass-form form { grid-template-columns: 1fr 1fr; }
       .cols { gap: 0; margin-top: 18px; }
         .note-block { grid-template-columns: 1fr; }
     }
     @media (max-width: 560px) {
-      .gets { grid-template-columns: 1fr; }
+      .gets, .klass .gets { grid-template-columns: 1fr; }
+      .join.klass-form form { grid-template-columns: 1fr; }
     }
     @media (max-width: 460px) {
       .top h1 { font-size: 38px; }
@@ -228,6 +245,7 @@
             <button type="submit" class="cta-button">Count me in</button>
           </form>
           <p class="note">No account to create. Use the address you write with, it is the one we switch Pro on for. We write to you once a day in November, then we stop.</p>
+          <p class="note">Teaching? <a href="#class" style="color:#fff;text-decoration:underline;text-underline-offset:3px">Sign up your class</a> with a goal of five to fifteen pages.</p>
         </div>
         </div>
 
@@ -334,8 +352,41 @@
           </div>
           <div class="get">
             <h3>The cap comes off</h3>
-            <p>Screenplay Editor limits how much it formats for you each day when you are not paying, and at three pages a day that limit is in the way. It is off for all of November for everyone signed up, and if you finish you keep it through January, which is when the rewrite happens anyway.</p>
+            <p>Screenplay Editor limits how much it formats for you each day when you are not paying, and at three pages a day that limit is in the way. It is off for all of November for everyone signed up.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVEC SA CLASSE ============ -->
+    <section class="band klass" id="class">
+      <div class="wrap">
+        <h2>With your class</h2>
+        <p>NaNoWriMo used to run a programme for classrooms, and it closed with the rest of NaNoWriMo in 2025. This is the screenplay version of it. Your students do not write ninety pages: you pick a goal your class can reach, and the month ends with a finished short film script for every student.</p>
+        <div class="gets">
+          <div class="get">
+            <h3>A goal they can reach</h3>
+            <p>Five, ten or fifteen pages, chosen by you. Ten pages is a page every three days, which fits around everything else they have to do, and it is the length of a real short film.</p>
+          </div>
+          <div class="get">
+            <h3>A plan for the first week</h3>
+            <p>Our free <a href="/screenwriting-lesson-plans/">five-lesson unit</a> gets the class ready: what the camera sees, the format, action, dialogue, and a first scene read aloud. Lesson five makes a good first day of the month.</p>
+          </div>
+          <div class="get">
+            <h3>Pro for the whole class</h3>
+            <p>Send us your class list and every student gets Pro for November. If they are under 18 on school Google accounts, your administrator approves the extension once and we send them the steps. Without it, the class still takes part with the free template and counts pages by hand.</p>
+          </div>
+        </div>
+        <div class="join light klass-form" id="join-class">
+          <form novalidate data-role="teacher">
+            <label>Your email<input type="email" name="email" placeholder="you@school.org" autocomplete="email"></label>
+            <label>School<input type="text" name="school" placeholder="Name and city" autocomplete="organization"></label>
+            <label>Students<input type="number" name="students" min="1" max="500" placeholder="25" inputmode="numeric"></label>
+            <label>Pages each<select name="goal"><option value="5">5</option><option value="10" selected>10</option><option value="15">15</option></select></label>
+            <input type="text" name="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="cta-button">Sign up my class</button>
+          </form>
+          <p class="note">You sign up, your students do not. We never ask for a student's address: if you want Pro for the class, you send us the list yourself.</p>
         </div>
       </div>
     </section>
@@ -452,17 +503,27 @@
           btn.disabled = true;
           btn.textContent = 'One second';
 
+          var payload = { email: email, hp: form.hp.value, src: ref + ':' + box.id };
+          var isTeacher = form.dataset.role === 'teacher';
+          if (isTeacher) {
+            payload.role = 'teacher';
+            payload.school = form.school.value;
+            payload.students = form.students.value;
+            payload.goal = form.goal.value;
+          }
           fetch(API, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ email: email, hp: form.hp.value, src: ref + ':' + box.id })
+            body: JSON.stringify(payload)
           }).then(function (r) { return r.json(); }).then(function (d) {
             if (!d || !d.ok) throw new Error('nope');
             // On ne remercie pas, on rappelle la date : c'est elle qui compte.
-            box.innerHTML = '<p class="said">You are signed up. A note is on its way to you now, then nothing until <b>November 1st</b>.</p>';
+            box.innerHTML = isTeacher
+              ? '<p class="said">Your class is signed up. A note with the lesson plans is on its way to you now, then nothing until <b>November 1st</b>.</p>'
+              : '<p class="said">You are signed up. A note is on its way to you now, then nothing until <b>November 1st</b>.</p>';
           }).catch(function () {
             btn.disabled = false;
-            btn.textContent = 'Count me in';
+            btn.textContent = isTeacher ? 'Sign up my class' : 'Count me in';
             var err = document.createElement('p');
             err.className = 'bad';
             err.textContent = 'That did not go through. Try once more, or write to hugopthomas@gmail.com.';
