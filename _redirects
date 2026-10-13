@@ -13,10 +13,9 @@
 # Pour canonicaliser www -> apex ou rediriger dreamscene.eu : passer par des
 # "Redirect Rules" Cloudflare (dashboard), pas par ce fichier.
 
-# Réservation d'une démo de 20 min (Calendly). Adresse à imprimer partout : /demo.
-# Si le lien Calendly change, ne modifier QUE cette ligne.
-/demo  https://calendly.com/hugopthomas/30min  302
-/demo/  https://calendly.com/hugopthomas/30min  302
+# /demo (démo de 20 min, Calendly) : PAS ici, Cloudflare ignore les URL absolues
+# (le lien renvoyait 404 du 28/09 au 13/10/2026). C'est la page demo/index.html
+# qui redirige ; si le lien Calendly change, modifier cette page.
 
 # First Draft November vit sur son propre domaine depuis le 01/10/2026 ; les
 # 300 mails déjà partis et le lien CipherWrite pointent encore ici.
