@@ -19,5 +19,4 @@
 
 # First Draft November vit sur son propre domaine depuis le 01/10/2026 ; les
 # 300 mails déjà partis et le lien CipherWrite pointent encore ici.
-/november  https://firstdraftnovember.org/  301
-/november/  https://firstdraftnovember.org/  301
+# /november : redirigé par november.html (Cloudflare ignore les URL absolues ici)
