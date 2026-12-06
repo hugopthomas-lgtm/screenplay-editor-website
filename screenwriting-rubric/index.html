@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screenwriting Rubric for Students: Free, Printable and Editable</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="A free screenwriting rubric for a student scene or short film script. Pick your criteria, set the points, then print it or paste it into Google Docs or Word. Four levels, written by a filmmaker.">
+  <link rel="canonical" href="https://screenplayeditor.app/screenwriting-rubric/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Screenplay Editor">
+  <meta property="og:title" content="Screenwriting Rubric for Students: Free, Printable and Editable">
+  <meta property="og:description" content="Pick your criteria, set the points, then print the rubric or paste it into Google Docs or Word. Free to copy and adapt.">
+  <meta property="og:url" content="https://screenplayeditor.app/screenwriting-rubric/">
+  <meta property="og:image" content="https://screenplayeditor.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/header.js"></script>
+  <script src="/footer.js"></script>
+  <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/buttons.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <style>
+    .hero { padding-bottom: 20px; }
+    .hero h1 { text-wrap: balance; max-width: 20ch; }
+    .hero .lead { max-width: 60ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; align-items: center; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--ink-3); }
+    .facts strong { color: var(--ink); }
+    .section { padding-top: 66px; }
+    .section h2 { font-size: var(--t-2xl); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 0 0 12px; text-wrap: balance; }
+    .section h3 { font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 30px 0 8px; }
+    .section p { font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); max-width: 64ch; margin: 0 0 14px; }
+    .section ol, .section ul { max-width: 64ch; color: var(--ink-3); font-size: var(--t-base); line-height: var(--lh-body); margin: 0 0 14px; padding-left: 22px; }
+    .section li + li { margin-top: 8px; }
+    .section a { color: var(--violet-dark); text-decoration: underline; text-underline-offset: 3px; }
+    .section a.cta-button { color: #fff; text-decoration: none; }
+    .eyebrow { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); margin: 0 0 8px; }
+    .tbl { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: var(--t-sm); }
+    .tbl th, .tbl td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
+    .tbl th { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); }
+    .tbl td:first-child { font-weight: var(--w-bold); color: var(--ink); }
+    .tbl td { color: var(--ink-3); }
+    .tblwrap { overflow-x: auto; }
+    .rubric td:first-child { min-width: 130px; }
+    .rubric td { min-width: 150px; }
+    .rubric td.pts { min-width: 70px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .builder { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 26px 26px 22px; margin: 18px 0 26px; }
+    .builder p { margin: 0 0 12px; }
+    .picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 26px; margin: 0 0 6px; padding: 0 !important; list-style: none; max-width: none !important; }
+    .picks li { margin: 0 !important; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .picks label { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: var(--t-base); cursor: pointer; }
+    .picks input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--violet-dark); }
+    .picks select { font: inherit; font-size: var(--t-sm); color: var(--ink); background: #fff; border: 0; border-radius: 8px; box-shadow: var(--shadow-1); padding: 6px 8px; }
+    .total { font-weight: var(--w-bold); color: var(--ink); }
+    .sheet-head { display: none; }
+    .copied { font-size: var(--t-sm); color: var(--ink-3); }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 900px; margin: 6px 0 18px; }
+    .pair > div { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 20px 22px; }
+    .pair .lvl { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); margin: 0 0 8px; }
+    .pair .line { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 15px; line-height: 1.35; color: #111; margin: 0; }
+    .card { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 28px 26px; display: flex; flex-direction: column; gap: 10px; }
+    .card h3 { margin: 0; font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); }
+    .card p { margin: 0; font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 18px 0 0; }
+    .cta-band { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 34px 32px; margin-top: 22px; }
+    .cta-band p { margin-bottom: 18px; }
+    .tail { padding-bottom: 90px; }
+    .print-btn { font: inherit; cursor: pointer; }
+    @media (max-width: 800px) { .grid, .pair, .picks { grid-template-columns: 1fr; } }
+    @media print {
+      @page { size: landscape; margin: 12mm; }
+      site-header, .ftr-shell, .hero, .no-print, .builder, .cta-band { display: none !important; }
+      .section { padding-top: 0; }
+      .section.only-screen { display: none !important; }
+      .sheet-head { display: flex; gap: 40px; font-size: 12pt; margin: 0 0 14px; color: #000; }
+      .sheet-head span { flex: 1; border-bottom: 1px solid #000; padding-bottom: 4px; }
+      .tblwrap { overflow: visible; }
+      .tbl { font-size: 10pt; }
+      .tbl th, .tbl td { border: 1px solid #999; color: #000; padding: 7px 9px; }
+      .tbl th { color: #000; }
+      .rubric td, .rubric td:first-child { min-width: 0; }
+    }
+  </style>
+  <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+  <site-header></site-header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">For teachers</p>
+      <h1>A screenwriting rubric you can print or edit</h1>
+      <p class="lead">This is the rubric I would use to mark a student scene or a short film script. It has four levels, and each one describes what the page looks like, so a student can read their mark and know what to change. Choose the criteria that fit your assignment, decide what counts double, then print it or paste it into your own document.</p>
+      <ul class="facts">
+        <li><strong>Ages:</strong> 12 and up</li>
+        <li><strong>Works for:</strong> a single scene or a short film script</li>
+        <li><strong>Formats:</strong> print, Google Docs, Word</li>
+        <li><strong>Price:</strong> free, no sign-up</li>
+      </ul>
+    </section>
+
+    <section class="wrap section" id="rubric">
+      <h2 class="no-print">Build your rubric</h2>
+      <div class="builder no-print">
+        <p>Tick the criteria you want to mark. A criterion that counts double is scored out of eight.</p>
+        <ul class="picks" id="picks"></ul>
+        <div class="hero-actions">
+          <button class="cta-button print-btn" type="button" id="print">Print the rubric</button>
+          <button class="cta-quiet print-btn" type="button" id="copy">Copy it for Google Docs or Word</button>
+          <span class="copied" id="copied" role="status"></span>
+        </div>
+      </div>
+      <div class="sheet-head"><span>Name</span><span>Title of the script</span><span>Date</span></div>
+      <div class="tblwrap">
+        <table class="tbl rubric" id="table"></table>
+      </div>
+      <p class="total" id="total"></p>
+    </section>
+
+    <section class="wrap section only-screen">
+      <h2>What each criterion looks like on the page</h2>
+      <p>A rubric only helps if a student can see the difference between two levels. Here is the same moment written at level two and at level four, for the three criteria that students find hardest.</p>
+
+      <h3>Visual writing</h3>
+      <p>The question to ask of every line of action is whether a camera could record it. A feeling cannot be filmed, but what a person does because of that feeling can.</p>
+      <div class="pair">
+        <div><p class="lvl">Level 2</p><p class="line">Maya is devastated. She has loved that dog since she was six and cannot imagine the house without him.</p></div>
+        <div><p class="lvl">Level 4</p><p class="line">Maya unclips the lead from the hook by the door. Winds it up. Puts it in the drawer with the batteries.</p></div>
+      </div>
+
+      <h3>Dialogue</h3>
+      <p>At level two, characters say what they feel and tell each other things they both already know. At level four, the line is about something else and the feeling comes through anyway.</p>
+      <div class="pair">
+        <div><p class="lvl">Level 2</p><p class="line">DAD<br>I'm angry that you lied to me about the party on Saturday.</p></div>
+        <div><p class="lvl">Level 4</p><p class="line">DAD<br>Whose jacket is that?</p></div>
+      </div>
+
+      <h3>Scene construction</h3>
+      <p>A scene earns its place when somebody wants something, somebody or something is in the way, and things are different at the end. The quickest test is to ask the student what would be lost if the scene were cut.</p>
+      <div class="pair">
+        <div><p class="lvl">Level 2</p><p class="line">Two friends eat lunch and talk about the exam. The bell rings. They leave.</p></div>
+        <div><p class="lvl">Level 4</p><p class="line">One friend needs the other's notes before the bell and cannot say why. She gets them, and it costs her the friendship.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap section only-screen">
+      <h2>How to mark with it</h2>
+      <ol>
+        <li>Give the rubric out with the assignment, before anyone writes. Students write better scenes when they have read level four first.</li>
+        <li>Mark the format line with the <a href="/tools/format-checker">format checker</a>. It reads a PDF and lists the errors in a few seconds, which leaves your time for the story.</li>
+        <li>Read the scene once without a pen. Then circle one box per row, and write one sentence about the row that would improve the scene most.</li>
+        <li>If you run a second draft, mark the revision row only on what changed between the two.</li>
+      </ol>
+      <p>The total is a number of points. To turn it into a percentage, divide the points a student earned by the total shown under the table.</p>
+
+      <h3>A checklist for students</h3>
+      <p>Students can check their own page against these six questions before they hand it in.</p>
+      <ul>
+        <li>Does every scene start with a heading that says inside or outside, where, and when?</li>
+        <li>Could a camera film every sentence of my action lines?</li>
+        <li>Is each character's name spelled the same way every time it appears?</li>
+        <li>Does anyone say exactly what they feel? Can I cut that line?</li>
+        <li>What does my main character want in this scene, and what is in the way?</li>
+        <li>Is something different at the end of the scene?</li>
+      </ul>
+
+      <h3>Where it meets writing standards</h3>
+      <p>If you teach in the United States and need to tie the assignment to the Common Core, a screenplay is narrative writing. The dialogue and scene construction rows cover narrative techniques such as dialogue and pacing (W.9-10.3.b), the visual writing row covers precise, telling detail (W.9-10.3.d), and the revision row covers planning, revising and rewriting (W.9-10.5).</p>
+
+      <div class="cta-band">
+        <p>The rubric is the last page of a complete unit. The <a href="/screenwriting-lesson-plans/">screenwriting lesson plans</a> take a class from the first lesson to a finished scene in five lessons of fifty minutes, and the <a href="/screenplay-format-worksheets/">format worksheets</a> give you printable exercises with answer keys.</p>
+        <div class="hero-actions">
+          <a class="cta-button" href="/screenwriting-lesson-plans/">See the lesson plans</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section only-screen">
+      <h2>Who wrote this</h2>
+      <p>I'm Hugo Thomas, a French filmmaker. I have directed two feature films, both on Netflix, and my short films won awards at Clermont-Ferrand. I also make Screenplay Editor, which brings screenplay format into Google Docs and Word, and which students in more than a hundred schools already use. If you change a row and it works better with your class, I would like to hear about it.</p>
+    </section>
+
+    <section class="wrap section tail only-screen">
+      <h2>Questions</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Can I change the wording?</h3>
+          <p>Yes. Copy the table into Google Docs or Word and rewrite any box. You can print it, translate it and put it in your course pack. A link back to this page is appreciated, not required.</p>
+        </div>
+        <div class="card">
+          <h3>Does it work for a short film script, not only a scene?</h3>
+          <p>Yes. Tick the story structure row, which looks at the beginning, the middle and the ending of the whole script, and consider counting it double.</p>
+        </div>
+        <div class="card">
+          <h3>How do I mark a script written by a group?</h3>
+          <p>Mark the script once with the rubric, then tick the reading and notes row for each student. It gives every member of the group a line of their own.</p>
+        </div>
+        <div class="card">
+          <h3>How much should format count?</h3>
+          <p>One row out of six is enough. Format is the easiest thing to fix and the easiest to check, and a rubric that rewards it too much produces tidy pages where nothing happens.</p>
+        </div>
+        <div class="card">
+          <h3>Do students need screenwriting software?</h3>
+          <p>No. A scene can be written in Google Docs or Word with the <a href="/free-google-docs-screenplay-template">free screenplay template</a>. Software that formats as they type saves the time students would spend on margins.</p>
+        </div>
+        <div class="card">
+          <h3>Is there a version for a whole school?</h3>
+          <p>The rubric is free for everyone. If you want the writing tool for your classes, the <a href="/schools">page for schools</a> explains how it works and what it costs.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- PIED DE PAGE : écrit par build-footer.js depuis footer.js. Ne pas modifier à la main. -->
+  <footer class="ftr-shell">
+    <div class="ftr-wrap">
+      <div class="ftr-inner">
+        <div class="ftr-brand">
+          <a class="ftr-logo" href="/">scrrrr<span class="ftr-dot">.</span></a>
+          <p class="ftr-tag">Industry-standard screenplay formatting, inside the Google&nbsp;Docs you already have.</p>
+          <a class="ftr-lang" href="/fr/">Français</a>
+        </div>
+        <div class="ftr-cols">
+        <div class="ftr-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="https://chromewebstore.google.com/detail/scrrrr-screenplay-editor/cgnainjnmiaimmeephomhkhpcjahmfln" target="_blank" rel="noopener">Chrome extension</a></li>
+            <li><a href="https://workspace.google.com/marketplace/app/screenplay_editor_script_formatter_for_d/611158558476" target="_blank" rel="noopener">Google Docs add-on</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/compare/">Compare the tools</a></li>
+            <li><a href="/free-google-docs-screenplay-template">Free template</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="/resources/how-to-write-screenplay-google-docs">Write a screenplay in Google Docs</a></li>
+            <li><a href="/resources/screenplay-format-google-docs">Screenplay format</a></li>
+            <li><a href="/resources/">Genre templates</a></li>
+            <li><a href="/resources/chromebook">Write on a Chromebook</a></li>
+            <li><a href="/tools/">Free tools</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Who it is for</h3>
+          <ul>
+            <li><a href="/schools">Schools and teachers</a></li>
+            <li><a href="/screenwriting-lesson-plans/">Screenwriting lesson plans</a></li>
+            <li><a href="/landing-students">Film students</a></li>
+            <li><a href="/landing-professionals">Working screenwriters</a></li>
+            <li><a href="/landing-writers-rooms">Writers rooms</a></li>
+            <li><a href="/landing-theater">Playwrights</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Screenplay Editor</h3>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/support">Support</a></li>
+            <li><a href="https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00" target="_blank" rel="noopener">Manage my subscription</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="ftr-base">
+        <p>&copy; 2026 Screenplay Editor. Made by a screenwriter, for screenwriters.</p>
+        <a href="mailto:hugopthomas@gmail.com">hugopthomas@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+<!-- FIN DU PIED DE PAGE -->
+  <script>
+  (function () {
+    var LEVELS = ['4. Professional', '3. Secure', '2. Developing', '1. Beginning'];
+    var ROWS = [
+      { id: 'format', name: 'Format', on: true, cells: [
+        'No errors. A reader would not notice the format at all.',
+        'Two or three small slips, such as a missing capital or a blank line too many.',
+        'Elements are recognisable but often in the wrong place.',
+        'The page reads like prose with names in front of the lines.' ] },
+      { id: 'visual', name: 'Visual writing', on: true, cells: [
+        'Every line of action can be filmed. Feelings come through what characters do.',
+        'Mostly visual, with one or two lines that tell us what someone feels.',
+        'Action often explains thoughts or backstory.',
+        'Action is a summary of the story, not a description of what we see.' ] },
+      { id: 'dialogue', name: 'Dialogue', on: true, cells: [
+        'Characters sound different from each other and rarely say exactly what they mean.',
+        'Natural, with a few lines that state the obvious.',
+        'Characters explain the plot to each other.',
+        'Dialogue carries the whole scene and nothing happens around it.' ] },
+      { id: 'scene', name: 'Scene construction', on: true, cells: [
+        'Someone wants something, meets resistance, and the scene ends changed.',
+        'A clear want and a change, with some lines that could be cut.',
+        'Something happens, but nothing is at stake.',
+        'No want, no change. The scene could start or end anywhere.' ] },
+      { id: 'character', name: 'Character', on: true, cells: [
+        'We know who each person is from what they do in their first few lines.',
+        'Characters are distinct, with one who is mainly there to ask questions.',
+        'Characters are described in the action instead of being shown.',
+        'Characters could swap lines and nobody would notice.' ] },
+      { id: 'revision', name: 'Revision', on: true, cells: [
+        'The second draft is clearly different: lines cut, an ending changed, a note from the reading acted on.',
+        'Several real changes after the reading, mostly to dialogue.',
+        'The changes are corrections of spelling and format only.',
+        'The second draft is the first draft.' ] },
+      { id: 'structure', name: 'Story structure', on: false, cells: [
+        'A clear beginning, a turn in the middle, and an ending that the opening prepared.',
+        'Beginning, middle and end are there, with a middle that marks time.',
+        'Events follow each other without one causing the next.',
+        'The script stops instead of ending.' ] },
+      { id: 'reading', name: 'Reading and notes', on: false, cells: [
+        'Read with attention and gave a note that another writer used.',
+        'Took part in the reading and gave at least one specific note.',
+        'Read when asked. Notes stayed general.',
+        'Did not take part in the reading.' ] }
+    ];
+    var picks = document.getElementById('picks');
+    var table = document.getElementById('table');
+    var total = document.getElementById('total');
+    var copied = document.getElementById('copied');
+
+    ROWS.forEach(function (r) {
+      r.weight = 1;
+      var li = document.createElement('li');
+      var label = document.createElement('label');
+      var box = document.createElement('input');
+      box.type = 'checkbox'; box.checked = r.on;
+      box.addEventListener('change', function () { r.on = box.checked; draw(); });
+      label.appendChild(box);
+      label.appendChild(document.createTextNode(r.name));
+      var sel = document.createElement('select');
+      sel.setAttribute('aria-label', 'Weight of ' + r.name);
+      [['1', 'Counts once'], ['2', 'Counts double']].forEach(function (o) {
+        var op = document.createElement('option'); op.value = o[0]; op.textContent = o[1]; sel.appendChild(op);
+      });
+      sel.addEventListener('change', function () { r.weight = Number(sel.value); draw(); });
+      li.appendChild(label); li.appendChild(sel);
+      picks.appendChild(li);
+    });
+
+    function cell(tag, text, cls) {
+      var el = document.createElement(tag); el.textContent = text; if (cls) el.className = cls; return el;
+    }
+    function draw() {
+      table.textContent = '';
+      var head = document.createElement('tr');
+      head.appendChild(cell('th', 'Criterion'));
+      LEVELS.forEach(function (l) { head.appendChild(cell('th', l)); });
+      head.appendChild(cell('th', 'Points'));
+      table.appendChild(head);
+      var sum = 0, n = 0;
+      ROWS.forEach(function (r) {
+        if (!r.on) return;
+        n++; sum += 4 * r.weight;
+        var tr = document.createElement('tr');
+        tr.appendChild(cell('td', r.name));
+        r.cells.forEach(function (c) { tr.appendChild(cell('td', c)); });
+        tr.appendChild(cell('td', '/ ' + (4 * r.weight), 'pts'));
+        table.appendChild(tr);
+      });
+      total.textContent = n ? 'Total: ' + sum + ' points.' : 'Tick at least one criterion to build the rubric.';
+      copied.textContent = '';
+    }
+    draw();
+
+    document.getElementById('print').addEventListener('click', function () { window.print(); });
+    document.getElementById('copy').addEventListener('click', function () {
+      var html = '<table border="1" cellpadding="6" style="border-collapse:collapse;font-family:Arial;font-size:10pt">' + table.innerHTML + '</table><p>' + total.textContent + '</p>';
+      var text = Array.prototype.map.call(table.rows, function (row) {
+        return Array.prototype.map.call(row.cells, function (c) { return c.textContent; }).join('\t');
+      }).join('\n');
+      function done() { copied.textContent = 'Copied. Paste it into your document.'; }
+      function fallback() {
+        var range = document.createRange(); range.selectNode(table);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(range);
+        try { document.execCommand('copy'); done(); } catch (e) { copied.textContent = 'Select the table and copy it by hand.'; }
+        s.removeAllRanges();
+      }
+      if (navigator.clipboard && window.ClipboardItem) {
+        navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        })]).then(done, fallback);
+      } else { fallback(); }
+    });
+  })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Screenwriting rubric for students",
+    "description": "A free, printable and editable rubric for marking a student scene or short film script: format, visual writing, dialogue, scene construction, character and revision, on four levels.",
+    "educationalLevel": "Middle school, high school, first-year university",
+    "learningResourceType": "Rubric",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "author": { "@type": "Person", "name": "Hugo P. Thomas" },
+    "publisher": { "@type": "Organization", "name": "Screenplay Editor", "url": "https://screenplayeditor.app" },
+    "url": "https://screenplayeditor.app/screenwriting-rubric/",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Can I change the wording of the rubric?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Copy the table into Google Docs or Word and rewrite any box. You can print it, translate it and put it in your course pack." } },
+      { "@type": "Question", "name": "Does the rubric work for a short film script, not only a scene?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tick the story structure row, which looks at the beginning, the middle and the ending of the whole script, and consider counting it double." } },
+      { "@type": "Question", "name": "How do I mark a script written by a group?", "acceptedAnswer": { "@type": "Answer", "text": "Mark the script once with the rubric, then tick the reading and notes row for each student, so every member of the group has a line of their own." } },
+      { "@type": "Question", "name": "How much should format count in a screenwriting rubric?", "acceptedAnswer": { "@type": "Answer", "text": "One row out of six is enough. Format is the easiest thing to fix and to check, and a rubric that rewards it too much produces tidy pages where nothing happens." } }
+    ]
+  }
+  </script>
+</body>
+</html>

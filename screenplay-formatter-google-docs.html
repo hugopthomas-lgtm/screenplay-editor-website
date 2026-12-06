@@ -355,11 +355,103 @@
         margin: 10px 0;
       }
     }
+    /* ---- Paste formatter (tools/apps/paste-formatter.js) ---- */
+    [hidden] { display: none !important; }
+    .pf-tool { background: #F3F1F8; padding: 70px 30px 76px; }
+    .pf-inner { max-width: 1100px; margin: 0 auto; }
+    .pf-tool h2 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; color: var(--dark); margin-bottom: 12px; }
+    .pf-lead { font-size: 16px; line-height: 1.7; color: #555; max-width: 62ch; margin-bottom: 34px; }
+    .pf-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: 32px; align-items: start; }
+    .pf-col { min-width: 0; display: flex; flex-direction: column; }
+    .pf-label { font-size: 13px; font-weight: 600; color: #6B6B73; margin-bottom: 10px; }
+    .pf-input {
+      width: 100%; height: 560px; resize: vertical; border: 0; border-radius: 12px;
+      background: #fff; color: var(--dark); padding: 22px 24px;
+      font-family: 'Courier Prime', 'Courier New', Courier, monospace; font-size: 15px; line-height: 1.45;
+      box-shadow: 0 10px 30px rgba(26, 26, 26, 0.06);
+    }
+    .pf-input:focus { outline: 2px solid var(--violet); outline-offset: 2px; }
+    .pf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 16px; }
+    .pf-hint { flex: 1 1 220px; font-size: 13px; line-height: 1.6; color: #6B6B73; }
+    .pf-quiet {
+      background: transparent; border: 0; cursor: pointer; padding: 10px 0;
+      font-size: 14px; font-weight: 600; color: #3C3C44;
+    }
+    .pf-quiet:hover { color: var(--violet-dark); }
+    .pf-quiet:disabled, .pf-tool .cta-button:disabled { opacity: 0.45; cursor: default; }
+    .pf-quiet:focus-visible, .pf-tool .cta-button:focus-visible { outline: 2px solid var(--violet); outline-offset: 3px; }
+    .pf-tool .cta-button { border: 0; cursor: pointer; font-family: inherit; }
+
+    /* The sheet is a US Letter page to scale: --pf-in is one inch of paper.
+       It is 96px when there is room, and shrinks with the column on a phone. */
+    .pf-sheet-wrap { container-type: inline-size; }
+    .pf-sheet {
+      --pf-pad: 36px;
+      --pf-in: min(96px, calc((100cqw - 2 * var(--pf-pad)) / 6));
+      background: #fff; color: #000; border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(26, 26, 26, 0.08);
+      padding: 44px var(--pf-pad); height: 560px; overflow-y: auto; overflow-x: hidden;
+      font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+      font-size: clamp(11px, calc(var(--pf-in) / 6), 16px); line-height: 1.2;
+    }
+    .pf-line { margin: 0; white-space: pre-wrap; overflow-wrap: break-word; }
+    .pf-blank { height: 1.2em; }
+    .pf-right { text-align: right; }
+    .pf-center { text-align: center; }
+    .pf-bold { font-weight: 700; }
+    .pf-empty, .pf-page-break { font-family: var(--sans, sans-serif); font-size: 14px; line-height: 1.6; color: #9A9AA2; }
+    .pf-page-break { margin: 2.4em 0; text-align: center; }
+    .pf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 20px; }
+    .pf-status, .pf-note { font-size: 14px; line-height: 1.6; color: #3C3C44; margin-top: 14px; }
+    .pf-note { color: #6B6B73; }
+    .pf-private { font-size: 13px; line-height: 1.6; color: #6B6B73; margin-top: 14px; }
+
+    /* The box bridge.js adds under the tool after a download. */
+    .pf-tool .bridge { max-width: 1100px; margin: 44px auto 0; background: #fff; border-radius: 16px; padding: 30px 32px; box-shadow: 0 10px 30px rgba(26, 26, 26, 0.06); }
+    .pf-tool .bridge h3 { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--dark); margin-bottom: 10px; }
+    .pf-tool .bridge p { font-size: 16px; line-height: 1.6; color: #6B6B73; max-width: 64ch; margin-bottom: 20px; }
+    .pf-tool .bridge-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+    .pf-tool .cta-quiet { font-size: 14px; font-weight: 600; color: #3C3C44; padding: 10px 0; }
+    .pf-tool .cta-quiet:hover { color: var(--violet-dark); }
+
+    @media (max-width: 900px) {
+      .pf-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+      .pf-input { height: 300px; }
+      .pf-sheet { height: auto; max-height: 520px; min-height: 200px; }
+    }
+    @media (max-width: 600px) {
+      .pf-tool { padding: 50px 20px 56px; }
+      .pf-tool h2 { font-size: 24px; }
+      .pf-input { padding: 18px; font-size: 14px; }
+      .pf-sheet { --pf-pad: 18px; padding-top: 26px; padding-bottom: 26px; }
+      .pf-tool .cta-button { width: 100%; text-align: center; }
+      .pf-tool .bridge { padding: 24px 20px; }
+    }
   </style>
   <script src="/header.js"></script>
   <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/tokens.css">
   <link rel="stylesheet" href="/buttons.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Screenplay Formatter",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "url": "https://screenplayeditor.app/screenplay-formatter-google-docs",
+  "description": "Paste a script in plain text and get it formatted to industry standard, then download it for Google Docs or Word. It is free and it runs in your browser.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hugo Thomas"
+  }
+}
+  </script>
 </head>
 
 <body>
@@ -373,6 +465,38 @@
           Screenplay Editor formats your script to industry standard right inside Google Docs. No new software, no markup to learn, free to start. The same editor also runs inside Microsoft&nbsp;Word, on Mac and Windows.
         </p>
         <a href="https://workspace.google.com/marketplace/app/screenplay_editor_script_formatter_for_d/611158558476" class="cta-button">Try Screenplay Editor, it's free to start</a>
+      </div>
+    </section>
+
+    <section class="pf-tool" id="formatter">
+      <div class="pf-inner">
+        <h2>Paste your script, get it formatted</h2>
+        <p class="pf-lead">Type or paste a scene in plain text. The page on the right shows it in screenplay format as you type, and you can download it as a document that opens in Google Docs or Word.</p>
+
+        <div class="pf-grid">
+          <div class="pf-col">
+            <label class="pf-label" for="pf-input">Your script, in plain text</label>
+            <textarea class="pf-input" id="pf-input" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+            <div class="pf-row">
+              <p class="pf-hint">Put a character name in capitals on its own line, and the dialogue on the line below it.</p>
+              <button class="pf-quiet" id="pf-clear" type="button">Clear</button>
+            </div>
+          </div>
+
+          <div class="pf-col">
+            <p class="pf-label" id="pf-sheet-label">Your formatted page</p>
+            <div class="pf-sheet-wrap">
+              <div class="pf-sheet" id="pf-sheet" role="region" aria-labelledby="pf-sheet-label" tabindex="0"></div>
+            </div>
+            <p class="pf-note" id="pf-note" hidden></p>
+            <div class="pf-actions">
+              <button class="cta-button" id="pf-download" type="button" data-track-done>Download for Google Docs or Word</button>
+              <button class="pf-quiet" id="pf-copy" type="button">Copy as Fountain</button>
+            </div>
+            <p class="pf-status" id="pf-status" role="status" aria-live="polite" hidden></p>
+            <p class="pf-private">The formatting happens in your browser. Your script is never uploaded.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -443,5 +567,6 @@
       <p class="footer-copy">© 2025 Screenplay Editor. Made for screenwriters.</p>
     </div>
   </footer>
+  <script type="module" src="/tools/apps/paste-formatter.js"></script>
 </body>
 </html>

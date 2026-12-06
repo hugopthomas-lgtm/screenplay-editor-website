@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screenplay Format Worksheets for Students (Free, with Answer Keys)</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="Four free printable screenplay format worksheets with answer keys, plus a one-page format cheat sheet: label the page, find the mistakes, turn a story into a script. For ages 12 and up.">
+  <link rel="canonical" href="https://screenplayeditor.app/screenplay-format-worksheets/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Screenplay Editor">
+  <meta property="og:title" content="Screenplay Format Worksheets for Students (Free, with Answer Keys)">
+  <meta property="og:description" content="Four printable worksheets with answer keys and a one-page screenplay format cheat sheet. Free to copy and adapt.">
+  <meta property="og:url" content="https://screenplayeditor.app/screenplay-format-worksheets/">
+  <meta property="og:image" content="https://screenplayeditor.app/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/header.js"></script>
+  <script src="/footer.js"></script>
+  <link rel="preload" href="/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/buttons.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <style>
+    .hero { padding-bottom: 20px; }
+    .hero h1 { text-wrap: balance; max-width: 20ch; }
+    .hero .lead { max-width: 60ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; align-items: center; }
+    .hero-note { font-size: var(--t-sm); color: var(--ink-3); margin-top: 14px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--ink-3); }
+    .facts strong { color: var(--ink); }
+    .section { padding-top: 66px; }
+    .section h2 { font-size: var(--t-2xl); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 0 0 12px; text-wrap: balance; }
+    .section h3 { font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); margin: 30px 0 8px; }
+    .section p { font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); max-width: 64ch; margin: 0 0 14px; }
+    .section ol, .section ul { max-width: 64ch; color: var(--ink-3); font-size: var(--t-base); line-height: var(--lh-body); margin: 0 0 14px; padding-left: 22px; }
+    .section li + li { margin-top: 8px; }
+    .section a { color: var(--violet-dark); text-decoration: underline; text-underline-offset: 3px; }
+    .section a.cta-button { color: #fff; text-decoration: none; }
+    .eyebrow { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); margin: 0 0 8px; }
+    .task { font-size: var(--t-base); color: var(--ink); max-width: 64ch; margin: 0 0 16px; }
+    .k { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 0.92em; background: var(--paper-3, #f1f1f4); border-radius: 6px; padding: 1px 6px; }
+    .tbl { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: var(--t-sm); max-width: 980px; }
+    .tbl th, .tbl td { text-align: left; padding: 12px 14px; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
+    .tbl th { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); }
+    .tbl td:first-child { font-weight: var(--w-bold); color: var(--ink); white-space: nowrap; }
+    .tbl td { color: var(--ink-3); }
+    .tblwrap { overflow-x: auto; }
+    .sheet { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 24px 26px; margin: 8px 0 18px; max-width: 64ch; }
+    .sheet p { color: var(--ink); margin: 0 0 10px; }
+    .sheet p:last-child { margin-bottom: 0; }
+    .page { background: #fff; box-shadow: var(--shadow-1); border-radius: 4px; padding: 34px 40px; margin: 8px 0 18px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; line-height: 1; color: #111; max-width: 560px; }
+    .page div { margin: 0; position: relative; }
+    .page .b { height: 14px; }
+    .page .ch { margin-left: 45%; }
+    .page .pa { margin-left: 35%; margin-right: 32%; }
+    .page .di { margin-left: 23%; margin-right: 22%; }
+    .page .tr { text-align: right; }
+    .page.numbered { padding-left: 54px; }
+    .tr .num { left: auto; right: 76px; }
+    .num { position: absolute; left: -28px; top: -3px; width: 20px; height: 20px; border-radius: 50%; background: var(--violet-dark); color: #fff; font-family: var(--sans); font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
+    .bank { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 16px; padding: 0 !important; list-style: none; }
+    .bank li { margin: 0 !important; background: var(--paper-2); box-shadow: var(--shadow-1); border-radius: 999px; padding: 6px 14px; font-size: var(--t-sm); color: var(--ink); }
+    .blanks { list-style: none; padding: 0 !important; columns: 2; column-gap: 40px; max-width: 520px !important; }
+    .blanks li { margin: 0 0 14px !important; break-inside: avoid; border-bottom: 1px solid rgba(0,0,0,0.25); padding-bottom: 4px; color: var(--ink); }
+    .checks { list-style: none; padding: 0 !important; }
+    .checks li { display: grid; grid-template-columns: minmax(0, 1fr) 54px 54px; gap: 10px; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(0,0,0,0.08); margin: 0 !important; color: var(--ink); }
+    .checks li.h { font-size: var(--t-xs); text-transform: uppercase; letter-spacing: var(--ls-caps); color: var(--violet); font-weight: var(--w-bold); }
+    .checks .bx { width: 20px; height: 20px; border-radius: 5px; box-shadow: inset 0 0 0 1.5px rgba(0,0,0,0.35); justify-self: center; }
+    .checks .yes { box-shadow: none; background: var(--violet-dark); }
+    details.answer { max-width: 64ch; margin: 0 0 18px; }
+    details.answer summary { cursor: pointer; font-weight: var(--w-bold); color: var(--violet-dark); font-size: var(--t-base); }
+    details.answer[open] summary { margin-bottom: 10px; }
+    .card { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 28px 26px; display: flex; flex-direction: column; gap: 10px; }
+    .card h3 { margin: 0; font-size: var(--t-lg); font-weight: var(--w-bold); letter-spacing: var(--ls-label); }
+    .card p { margin: 0; font-size: var(--t-base); line-height: var(--lh-body); color: var(--ink-3); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 18px 0 0; }
+    .cta-band { background: var(--paper-2); border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 34px 32px; margin-top: 22px; }
+    .cta-band p { margin-bottom: 18px; }
+    .tail { padding-bottom: 90px; }
+    .toc { margin: 26px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 14px; max-width: 70ch; }
+    .toc li { margin: 0; }
+    .toc a { display: inline-block; font-size: var(--t-sm); color: var(--violet-dark); background: var(--paper-2); box-shadow: var(--shadow-1); border-radius: 999px; padding: 7px 14px; text-decoration: none; }
+    .toc a:hover { color: var(--paper-2); background: var(--violet-dark); }
+    .print-btn { font: inherit; cursor: pointer; }
+    .ws-head { display: none; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } .page { padding: 24px 20px; font-size: 12px; } .page.numbered { padding-left: 44px; } .num { left: -24px; } .blanks { columns: 1; } }
+    @media print {
+      @page { margin: 16mm; }
+      site-header, .ftr-shell, .hero, .no-print, .cta-band, details.answer summary { display: none !important; }
+      .section { padding-top: 0; }
+      .ws { break-before: page; }
+      .ws:first-of-type { break-before: auto; }
+      .ws-head { display: flex; gap: 40px; font-size: 11pt; margin: 0 0 18px; color: #000; }
+      .ws-head span { flex: 1; border-bottom: 1px solid #000; padding-bottom: 4px; }
+      .page, .sheet, .card, .bank li { box-shadow: none; border: 1px solid #bbb; }
+      .num { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .checks .yes { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      /* Par défaut on imprime les fiches SANS les corrigés. */
+      details.answer { display: none; }
+      body.keys details.answer { display: block; }
+      body.keys details.answer > *:not(summary) { display: block; }
+      body.keys .ws > *:not(details):not(h2):not(.eyebrow) { display: none !important; }
+      body.keys .ws-head { display: none !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="/footer.css">
+</head>
+<body>
+  <site-header></site-header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">For teachers</p>
+      <h1>Screenplay format worksheets, with answer keys</h1>
+      <p class="lead">Four worksheets that teach the format of a screenplay by making students use it, and a one-page cheat sheet to keep on the desk. Each worksheet fits on one sheet of paper and takes fifteen to twenty-five minutes. The answer keys print separately, so you can hand out the questions and keep the answers.</p>
+      <ul class="facts">
+        <li><strong>Ages:</strong> 12 and up</li>
+        <li><strong>Time:</strong> 15 to 25 minutes each</li>
+        <li><strong>Needs:</strong> a printer, or Google Docs or Word</li>
+        <li><strong>Price:</strong> free, no sign-up</li>
+      </ul>
+      <ul class="toc">
+        <li><a href="#label">1. Label the page</a></li>
+        <li><a href="#mistakes">2. Find the eight mistakes</a></li>
+        <li><a href="#story">3. From story to script</a></li>
+        <li><a href="#camera">4. Can a camera film it?</a></li>
+        <li><a href="#cheat-sheet">Format cheat sheet</a></li>
+      </ul>
+      <div class="hero-actions">
+        <button class="cta-button print-btn" type="button" id="print-ws">Print the worksheets</button>
+        <button class="cta-quiet print-btn" type="button" id="print-keys">Print the answer keys</button>
+      </div>
+      <p class="hero-note">Each worksheet prints on its own page, with a line for the student's name.</p>
+    </section>
+
+    <section class="wrap section ws" id="label">
+      <div class="ws-head"><span>Name</span><span>Date</span></div>
+      <p class="eyebrow">Worksheet 1</p>
+      <h2>Label the page</h2>
+      <p class="task">A screenplay page is made of six kinds of lines, and each kind always sits in the same place. Write the name of each numbered element, using the word bank.</p>
+      <ul class="bank">
+        <li>Action</li><li>Character</li><li>Dialogue</li><li>Parenthetical</li><li>Scene heading</li><li>Transition</li>
+      </ul>
+      <div class="page numbered" aria-label="A screenplay page with six numbered elements">
+        <div><span class="num">1</span>INT. SCHOOL GYM - DAY</div>
+        <div class="b"></div>
+        <div><span class="num">2</span>Empty bleachers. A banner reads GOOD LUCK SENIORS,</div>
+        <div>one corner hanging loose.</div>
+        <div class="b"></div>
+        <div>PRIYA (16) drags a ladder across the floor.</div>
+        <div class="b"></div>
+        <div class="ch"><span class="num">3</span>COACH DIAZ</div>
+        <div class="pa"><span class="num">4</span>(from the doorway)</div>
+        <div class="di"><span class="num">5</span>You're not on the committee.</div>
+        <div class="b"></div>
+        <div class="ch">PRIYA</div>
+        <div class="di">Somebody has to fix it.</div>
+        <div class="b"></div>
+        <div class="tr"><span class="num">6</span>CUT TO:</div>
+      </div>
+      <ul class="blanks">
+        <li>1.</li><li>2.</li><li>3.</li><li>4.</li><li>5.</li><li>6.</li>
+      </ul>
+      <p class="task">Then answer in one sentence each.</p>
+      <ol>
+        <li>Which three elements are always written in capitals?</li>
+        <li>Besides the place, what two things does a scene heading tell the reader?</li>
+        <li>How old is Priya, and where does the script say so?</li>
+      </ol>
+      <details class="answer">
+        <summary>Show the answer key</summary>
+        <p><strong>Worksheet 1.</strong> 1 is the scene heading, 2 is action, 3 is a character name, 4 is a parenthetical, 5 is dialogue, 6 is a transition.</p>
+        <ol>
+          <li>The scene heading, the character name above a speech, and the transition.</li>
+          <li>Whether the scene is inside or outside (INT. or EXT.), and the time of day.</li>
+          <li>She is sixteen. Her age is in brackets after her name, the first time she appears in the action, where her name is also in capitals.</li>
+        </ol>
+      </details>
+    </section>
+
+    <section class="wrap section ws" id="mistakes">
+      <div class="ws-head"><span>Name</span><span>Date</span></div>
+      <p class="eyebrow">Worksheet 2</p>
+      <h2>Find the eight mistakes</h2>
+      <p class="task">The writer of this page knew the story and did not know the format. Circle the eight mistakes, then write the page out again correctly.</p>
+      <div class="page" aria-label="A screenplay page with eight format mistakes">
+        <div>Kitchen - morning</div>
+        <div class="b"></div>
+        <div>We see Sam, who is 14 and has always hated mornings,</div>
+        <div>standing at the toaster. Nothing pops up.</div>
+        <div class="b"></div>
+        <div class="ch">Mum</div>
+        <div class="di">(sharply) You're going to be late.</div>
+        <div class="b"></div>
+        <div class="ch">SAM</div>
+        <div class="di">It's broken.</div>
+        <div class="b"></div>
+        <div>Mum pushes the lever down. The toast pops up at once.</div>
+        <div class="b"></div>
+        <div class="ch">SAMMY</div>
+        <div class="di">It hates me.</div>
+      </div>
+      <details class="answer">
+        <summary>Show the answer key</summary>
+        <p><strong>Worksheet 2.</strong> The eight mistakes, from the top of the page:</p>
+        <ol>
+          <li>The scene heading does not say INT. or EXT.</li>
+          <li>The scene heading is not in capitals.</li>
+          <li>"We see" is not needed. Everything in the action is something we see.</li>
+          <li>Sam's name is not in capitals the first time he appears, and his age should be in brackets.</li>
+          <li>"Has always hated mornings" cannot be filmed.</li>
+          <li>The name above the first speech is not in capitals.</li>
+          <li>The parenthetical is on the same line as the dialogue. It goes on its own line, under the name.</li>
+          <li>The same character is called SAM and then SAMMY.</li>
+        </ol>
+        <div class="page" aria-label="The same page, corrected">
+          <div>INT. KITCHEN - MORNING</div>
+          <div class="b"></div>
+          <div>SAM (14) stands at the toaster and stares at it.</div>
+          <div>Nothing pops up.</div>
+          <div class="b"></div>
+          <div class="ch">MUM</div>
+          <div class="pa">(sharply)</div>
+          <div class="di">You're going to be late.</div>
+          <div class="b"></div>
+          <div class="ch">SAM</div>
+          <div class="di">It's broken.</div>
+          <div class="b"></div>
+          <div>Mum pushes the lever down. The toast pops up at once.</div>
+          <div class="b"></div>
+          <div class="ch">SAM</div>
+          <div class="di">It hates me.</div>
+        </div>
+      </details>
+    </section>
+
+    <section class="wrap section ws" id="story">
+      <div class="ws-head"><span>Name</span><span>Date</span></div>
+      <p class="eyebrow">Worksheet 3</p>
+      <h2>From story to script</h2>
+      <p class="task">This paragraph tells a scene the way a story would. Write it as a screenplay page. You will need two scene headings, six lines of action or more, three speeches and one transition.</p>
+      <div class="sheet">
+        <p>It is late afternoon, outside a music shop. The shop is closed and the shutter is half down. Leo, who is fifteen, stands at the window holding a trumpet case. Inside, an old woman called Mrs. Aziz is counting the money in the till. Leo knocks on the glass. Without looking up, she points at the sign that says closed. He opens the case and holds the trumpet up against the window. It is bent almost in half. Now she looks. She comes to the door, unlocks it and says, "What did you do to it?" He says, "My brother sat on it." She says, "Your brother." He says nothing, and she holds the door open. Then we cut to the inside of the shop.</p>
+      </div>
+      <p class="task">Before you hand it in, check three things: every name is in capitals above its speech, nothing in your action lines is a thought, and there is one blank line between elements.</p>
+      <details class="answer">
+        <summary>Show the answer key</summary>
+        <p><strong>Worksheet 3.</strong> One correct version. Students will cut the action into lines differently, and that is fine.</p>
+        <div class="page" aria-label="The music shop scene, formatted">
+          <div>EXT. MUSIC SHOP - DAY</div>
+          <div class="b"></div>
+          <div>Closed. The shutter is half down.</div>
+          <div class="b"></div>
+          <div>LEO (15) stands at the window with a trumpet case.</div>
+          <div>Inside, MRS. AZIZ (70s) counts the till.</div>
+          <div class="b"></div>
+          <div>He knocks on the glass. Without looking up, she</div>
+          <div>points at the sign: CLOSED.</div>
+          <div class="b"></div>
+          <div>Leo opens the case. Holds the trumpet up against</div>
+          <div>the window. It is bent almost in half.</div>
+          <div class="b"></div>
+          <div>Now she looks. She unlocks the door.</div>
+          <div class="b"></div>
+          <div class="ch">MRS. AZIZ</div>
+          <div class="di">What did you do to it?</div>
+          <div class="b"></div>
+          <div class="ch">LEO</div>
+          <div class="di">My brother sat on it.</div>
+          <div class="b"></div>
+          <div class="ch">MRS. AZIZ</div>
+          <div class="di">Your brother.</div>
+          <div class="b"></div>
+          <div>Leo says nothing. She holds the door open.</div>
+          <div class="b"></div>
+          <div class="tr">CUT TO:</div>
+          <div class="b"></div>
+          <div>INT. MUSIC SHOP - DAY</div>
+        </div>
+        <p>Two points to raise with the class. LATE AFTERNOON is also a correct time of day, although most scripts keep to DAY or NIGHT unless the hour matters to the story. And nobody in the scene says whether Leo is telling the truth. Mrs. Aziz repeating "Your brother" is enough for the audience to wonder.</p>
+      </details>
+    </section>
+
+    <section class="wrap section ws" id="camera">
+      <div class="ws-head"><span>Name</span><span>Date</span></div>
+      <p class="eyebrow">Worksheet 4</p>
+      <h2>Can a camera film it?</h2>
+      <p class="task">A screenplay describes only what an audience can see and hear. Tick yes if a camera or a microphone could record the sentence, and no if it could not. Then rewrite the five "no" sentences so that they can be filmed.</p>
+      <ul class="checks">
+        <li class="h"><span>Sentence</span><span>Yes</span><span>No</span></li>
+        <li><span>1. Ana slams the locker shut.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>2. Ana is furious with her sister.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>3. The corridor empties. A bell rings.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>4. He remembers the summer they met.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>5. Tom checks his phone, then turns it face down on the desk.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>6. She has never trusted him.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>7. Rain runs down the classroom window.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>8. It is the worst day of his life.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>9. Kofi realises he has left the tickets at home.</span><span class="bx"></span><span class="bx"></span></li>
+        <li><span>10. The teacher writes DETENTION on the board and underlines it twice.</span><span class="bx"></span><span class="bx"></span></li>
+      </ul>
+      <details class="answer">
+        <summary>Show the answer key</summary>
+        <p><strong>Worksheet 4.</strong> A camera can film sentences 1, 3, 5, 7 and 10. It cannot film 2, 4, 6, 8 and 9, which describe a feeling, a memory or a thought. Here is one way to rewrite each of them. Any answer that shows the same thing through an action or a sound is correct.</p>
+        <ul>
+          <li>2. Ana takes her sister's photo off the fridge and drops it in the bin.</li>
+          <li>4. He stops at a postcard of a beach pinned above the desk. Straightens it.</li>
+          <li>6. She waits until he has left the room, then counts the money again.</li>
+          <li>8. He sits on the kerb in the rain with one shoe in his hand.</li>
+          <li>9. Kofi pats his jacket pockets. Then his jeans. He stops walking.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="wrap section ws" id="cheat-sheet">
+      <p class="eyebrow">Reference</p>
+      <h2>The screenplay format cheat sheet</h2>
+      <p>Every measurement is taken from the left edge of a US Letter page. If your students write in Google Docs or Word with a screenplay template or a formatting tool, the measurements are already set and they only need the first three columns.</p>
+      <div class="tblwrap">
+        <table class="tbl">
+          <tr><th>Element</th><th>What it does</th><th>Capitals</th><th>Starts at</th><th>Example</th></tr>
+          <tr><td>Scene heading</td><td>Says inside or outside, where, and when. Starts every new scene.</td><td>All</td><td>1.5 in</td><td><span class="k">INT. SCHOOL GYM - DAY</span></td></tr>
+          <tr><td>Action</td><td>What we see and hear, in the present tense.</td><td>A name the first time it appears</td><td>1.5 in</td><td><span class="k">PRIYA (16) drags a ladder.</span></td></tr>
+          <tr><td>Character</td><td>Who speaks. Sits above the speech.</td><td>All</td><td>3.7 in</td><td><span class="k">COACH DIAZ</span></td></tr>
+          <tr><td>Parenthetical</td><td>How a line is said, or to whom, only when it is not obvious.</td><td>None</td><td>3.1 in</td><td><span class="k">(from the doorway)</span></td></tr>
+          <tr><td>Dialogue</td><td>What the character says. A narrow column, never centred.</td><td>Normal</td><td>2.5 in</td><td><span class="k">You're not on the committee.</span></td></tr>
+          <tr><td>Transition</td><td>How we leave the scene. Used rarely.</td><td>All</td><td>Right margin</td><td><span class="k">CUT TO:</span></td></tr>
+        </table>
+      </div>
+      <h3>The page</h3>
+      <ul>
+        <li>Courier, 12 point, single spaced. Every screenplay uses the same font so that pages can be compared.</li>
+        <li>Margins of 1 inch at the top, the bottom and the right, and 1.5 inches on the left.</li>
+        <li>One blank line between elements. No blank line between a character name and the speech under it.</li>
+        <li>One page lasts about one minute on screen, which is why the format never changes.</li>
+      </ul>
+      <p>For the full explanation, with the settings for each menu, see the guide to <a href="/resources/screenplay-format-google-docs">screenplay format in Google Docs</a> or to <a href="/write-a-screenplay-in-word/">writing a screenplay in Word</a>.</p>
+    </section>
+
+    <section class="wrap section no-print">
+      <h2>How to use them in class</h2>
+      <p>The four worksheets follow the order in which students meet the format. The first is recognition, the second is correction, the third is production, and the fourth leaves format behind for the idea that matters more: a script contains only what can be filmed.</p>
+      <ol>
+        <li>Start with worksheet 1 in pairs, and correct it together with the page projected.</li>
+        <li>Give worksheet 2 as individual work. The rewrite is the part that teaches, so do not let students stop at circling.</li>
+        <li>Do worksheet 3 on a computer if you can. Open the <a href="/free-google-docs-screenplay-template">free screenplay template</a>, and in Google Classroom choose "Make a copy for each student" so that everyone starts from a formatted page.</li>
+        <li>Keep worksheet 4 for the day you introduce action lines, or use it as a ten-minute starter.</li>
+      </ol>
+      <div class="cta-band">
+        <p>These worksheets are the exercises of a longer unit. The <a href="/screenwriting-lesson-plans/">screenwriting lesson plans</a> give you five lessons of fifty minutes, minute by minute, and the <a href="/screenwriting-rubric/">screenwriting rubric</a> lets you mark the scene that students write at the end.</p>
+        <div class="hero-actions">
+          <a class="cta-button" href="/screenwriting-lesson-plans/">See the lesson plans</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section no-print">
+      <h2>Who wrote this</h2>
+      <p>I'm Hugo Thomas, a French filmmaker. I have directed two feature films, both on Netflix, and my short films won awards at Clermont-Ferrand. I also make Screenplay Editor, which brings screenplay format into Google Docs and Word, and which students in more than a hundred schools already use. The scenes on these worksheets were written for them and you are free to change them.</p>
+    </section>
+
+    <section class="wrap section tail no-print">
+      <h2>Questions</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>What age are the worksheets for?</h3>
+          <p>Twelve and up. Worksheets 1 and 4 work from the last years of primary school. Worksheets 2 and 3 suit middle school, high school and a first-year university class.</p>
+        </div>
+        <div class="card">
+          <h3>Can I edit them?</h3>
+          <p>Yes. Select a worksheet on this page, copy it and paste it into Google Docs or Word, then change the names or the scene. You can print them, translate them and put them in your course pack.</p>
+        </div>
+        <div class="card">
+          <h3>Do the answer keys print with the worksheets?</h3>
+          <p>No. "Print the worksheets" leaves the answers out, and "Print the answer keys" prints only the answers, one worksheet per page.</p>
+        </div>
+        <div class="card">
+          <h3>Do students need a computer?</h3>
+          <p>Not for worksheets 1, 2 and 4, which are done with a pen. Worksheet 3 can be handwritten too, although it is the right moment to open a template and write on a real page.</p>
+        </div>
+        <div class="card">
+          <h3>How do I check a whole class's format quickly?</h3>
+          <p>Ask for a PDF and run it through the <a href="/tools/format-checker">format checker</a>. It lists the format errors in a few seconds.</p>
+        </div>
+        <div class="card">
+          <h3>Is there a tool that does the formatting for students?</h3>
+          <p>Yes. Screenplay Editor places each line in the right column as students type, in Google Docs or in Word, and it is free for teachers. The <a href="/schools">page for schools</a> explains how a class starts.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- PIED DE PAGE : écrit par build-footer.js depuis footer.js. Ne pas modifier à la main. -->
+  <footer class="ftr-shell">
+    <div class="ftr-wrap">
+      <div class="ftr-inner">
+        <div class="ftr-brand">
+          <a class="ftr-logo" href="/">scrrrr<span class="ftr-dot">.</span></a>
+          <p class="ftr-tag">Industry-standard screenplay formatting, inside the Google&nbsp;Docs you already have.</p>
+          <a class="ftr-lang" href="/fr/">Français</a>
+        </div>
+        <div class="ftr-cols">
+        <div class="ftr-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="https://chromewebstore.google.com/detail/scrrrr-screenplay-editor/cgnainjnmiaimmeephomhkhpcjahmfln" target="_blank" rel="noopener">Chrome extension</a></li>
+            <li><a href="https://workspace.google.com/marketplace/app/screenplay_editor_script_formatter_for_d/611158558476" target="_blank" rel="noopener">Google Docs add-on</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/compare/">Compare the tools</a></li>
+            <li><a href="/free-google-docs-screenplay-template">Free template</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="/resources/how-to-write-screenplay-google-docs">Write a screenplay in Google Docs</a></li>
+            <li><a href="/resources/screenplay-format-google-docs">Screenplay format</a></li>
+            <li><a href="/resources/">Genre templates</a></li>
+            <li><a href="/resources/chromebook">Write on a Chromebook</a></li>
+            <li><a href="/tools/">Free tools</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Who it is for</h3>
+          <ul>
+            <li><a href="/schools">Schools and teachers</a></li>
+            <li><a href="/screenwriting-lesson-plans/">Screenwriting lesson plans</a></li>
+            <li><a href="/landing-students">Film students</a></li>
+            <li><a href="/landing-professionals">Working screenwriters</a></li>
+            <li><a href="/landing-writers-rooms">Writers rooms</a></li>
+            <li><a href="/landing-theater">Playwrights</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h3>Screenplay Editor</h3>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/support">Support</a></li>
+            <li><a href="https://billing.stripe.com/p/login/fZu4gz4fm3394IQaNZdAk00" target="_blank" rel="noopener">Manage my subscription</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="ftr-base">
+        <p>&copy; 2026 Screenplay Editor. Made by a screenwriter, for screenwriters.</p>
+        <a href="mailto:hugopthomas@gmail.com">hugopthomas@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+<!-- FIN DU PIED DE PAGE -->
+  <script>
+  (function () {
+    function print(keys) {
+      document.body.classList.toggle('keys', keys);
+      window.print();
+    }
+    document.getElementById('print-ws').addEventListener('click', function () { print(false); });
+    document.getElementById('print-keys').addEventListener('click', function () { print(true); });
+    window.addEventListener('afterprint', function () { document.body.classList.remove('keys'); });
+  })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Screenplay format worksheets with answer keys",
+    "description": "Four free printable worksheets that teach screenplay format (label the page, find the mistakes, turn a story into a script, write what a camera can film), with answer keys and a one-page format cheat sheet.",
+    "educationalLevel": "Middle school, high school, first-year university",
+    "learningResourceType": "Worksheet",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "author": { "@type": "Person", "name": "Hugo P. Thomas" },
+    "publisher": { "@type": "Organization", "name": "Screenplay Editor", "url": "https://screenplayeditor.app" },
+    "url": "https://screenplayeditor.app/screenplay-format-worksheets/",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What age are the screenplay format worksheets for?", "acceptedAnswer": { "@type": "Answer", "text": "Twelve and up. Worksheets 1 and 4 work from the last years of primary school. Worksheets 2 and 3 suit middle school, high school and a first-year university class." } },
+      { "@type": "Question", "name": "Can I edit the worksheets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Copy a worksheet into Google Docs or Word and change the names or the scene. You can print them, translate them and put them in your course pack." } },
+      { "@type": "Question", "name": "Do the answer keys print with the worksheets?", "acceptedAnswer": { "@type": "Answer", "text": "No. The worksheets print without the answers, and the answer keys print separately, one worksheet per page." } },
+      { "@type": "Question", "name": "Do students need a computer?", "acceptedAnswer": { "@type": "Answer", "text": "Not for worksheets 1, 2 and 4, which are done with a pen. Worksheet 3 can be handwritten, although it works best in a screenplay template in Google Docs or Word." } }
+    ]
+  }
+  </script>
+</body>
+</html>
