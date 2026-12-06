@@ -11,11 +11,12 @@
 // lignes vides là où les prédicats du moteur disent sans ambiguïté qu'un
 // élément commence : une tête de scène, une transition, un nom de personnage.
 //
-// Rien ne quitte la page : aucun envoi, aucun compteur. (track.js n'est pas
-// branché : la liste des outils est fermée côté serveur et cette page n'y est
-// pas.)
+// Le scénario ne quitte pas la page. track.js compte seulement quatre gestes
+// (page ouverte, texte tapé, résultat emporté, départ vers le produit), sous le
+// nom « screenplay-formatter-google-docs » de la liste fermée du serveur.
 
 import { parseFountain } from '../engine/parse-fountain.js';
+import { track } from './track.js';
 import { buildDocx } from '../engine/docx.js';
 import { buildFountain } from '../engine/write-fountain.js';
 import {
@@ -289,7 +290,7 @@ function mount() {
       : 'Your browser did not allow the copy. Select the text on the left and copy it from there.');
   }
 
-  input.addEventListener('input', () => { say(''); schedule(); });
+  input.addEventListener('input', () => { say(''); schedule(); track('run', { once: true }); });
   downloadButton.addEventListener('click', download);
   if (copyButton) copyButton.addEventListener('click', copyFountain);
   clearButton.addEventListener('click', () => {
@@ -304,9 +305,6 @@ function mount() {
   if (!input.value.trim()) input.value = SAMPLE;
   render();
 
-  // L'encart « continuez dans Google Docs ou Word » après un téléchargement.
-  // Il ne fait aucun envoi : il ajoute une carte sous l'outil, une fois.
-  import('./bridge.js').catch(() => {});
 }
 
 if (typeof document !== 'undefined') {
